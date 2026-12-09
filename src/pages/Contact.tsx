@@ -6,14 +6,16 @@ import { useToast } from "@/components/ui/use-toast";
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@/components/ui/collapsible";
 import TelephoneParticles from "@/components/ui/TelephoneParticles";
 import { useState } from "react";
+import { useSearchParams } from "react-router-dom";
 import SEOHead from "@/components/seo/SEOHead";
 
 const Contact = () => {
   const { toast } = useToast();
+  const [searchParams] = useSearchParams();
   const [formData, setFormData] = useState({
     name: "",
     email: "",
-    message: ""
+    message: searchParams.get("plan") ? `I am interested in ${searchParams.get("plan")}.` : ""
   });
   
   const [referralData, setReferralData] = useState({
@@ -139,7 +141,7 @@ const Contact = () => {
           <div className="max-w-3xl mx-auto text-center">
             <h1 className="text-4xl font-bold text-primary mb-6">Contact Us</h1>
             <p className="text-xl text-muted">
-              Get in touch with us to discuss your project.
+              Book a free, no-obligation consultation or tell us about your project.
             </p>
           </div>
         </div>
