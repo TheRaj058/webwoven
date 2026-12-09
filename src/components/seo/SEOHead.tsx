@@ -21,7 +21,7 @@ const SEOHead = ({
   const fullOgImage = ogImage.startsWith('http') ? ogImage : `https://webwoven.co.uk${ogImage}`;
   
   return (
-    <Helmet>
+    <Helmet defer={false}>
       <title>{title}</title>
       <meta name="description" content={description} />
 
