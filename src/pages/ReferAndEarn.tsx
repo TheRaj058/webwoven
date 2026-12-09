@@ -66,9 +66,9 @@ const ReferAndEarn = () => {
   return (
     <div className="min-h-screen pt-20">
       <SEOHead 
-        title="Refer & Earn 10% Commission | Web Woven Referral Program"
-        description="Earn 10% commission for every successful website referral. Simple referral program with transparent rewards. Start earning today with Web Woven's refer and earn program."
-        keywords="web development referral program, earn with website referrals, passive income web design, refer & earn web agency, website commission program"
+        title="Website Referral Programme | Earn 10% | Web Woven"
+        description="Refer a business to Web Woven and earn 10% on eligible completed, fully paid website projects. Read the referral terms and submit an introduction."
+        canonical="https://webwoven.co.uk/refer-and-earn"
       />
       {/* Hero Section */}
       <section className="py-20 bg-gradient-to-b from-background to-accent/20 relative overflow-hidden">
@@ -80,13 +80,9 @@ const ReferAndEarn = () => {
             </h1>
             <p className="text-xl text-muted-foreground mb-8 leading-relaxed">
               💰 Know someone who needs a website? Refer them to Web Woven, and if we close the deal, you'll earn 10% of the revenue from that project.<br />
-              <span className="font-semibold text-primary">No limits. No hassle. Just smart referrals and extra income.</span>
+              <span className="font-semibold text-primary">Rewards are subject to the programme terms below.</span>
             </p>
             
-            {/* Keywords for SEO */}
-            <div className="hidden">
-              web development referral program, earn with website referrals, passive income web design, refer & earn web agency, website commission program
-            </div>
           </div>
         </div>
       </section>
@@ -100,22 +96,22 @@ const ReferAndEarn = () => {
               <div className="bg-card p-6 rounded-lg shadow-sm border text-center hover:shadow-md transition-shadow">
                 <DollarSign className="h-12 w-12 text-primary mx-auto mb-4" />
                 <h3 className="text-xl font-semibold mb-2">10% Commission</h3>
-                <p className="text-muted-foreground">Earn with website referrals - get 10% of every successful project</p>
+                <p className="text-muted-foreground">Earn 10% on eligible completed and fully paid projects.</p>
               </div>
               <div className="bg-card p-6 rounded-lg shadow-sm border text-center hover:shadow-md transition-shadow">
                 <Users className="h-12 w-12 text-secondary mx-auto mb-4" />
                 <h3 className="text-xl font-semibold mb-2">Unlimited Referrals</h3>
-                <p className="text-muted-foreground">No limits on passive income web design referrals</p>
+                <p className="text-muted-foreground">Refer more than one business, subject to the programme terms.</p>
               </div>
               <div className="bg-card p-6 rounded-lg shadow-sm border text-center hover:shadow-md transition-shadow">
                 <Zap className="h-12 w-12 text-accent mx-auto mb-4" />
                 <h3 className="text-xl font-semibold mb-2">Quick Payments</h3>
-                <p className="text-muted-foreground">Get paid after project completion through our refer & earn web agency program</p>
+                <p className="text-muted-foreground">Receive your reward after the project is completed and paid in full.</p>
               </div>
               <div className="bg-card p-6 rounded-lg shadow-sm border text-center hover:shadow-md transition-shadow">
                 <Target className="h-12 w-12 text-primary mx-auto mb-4" />
                 <h3 className="text-xl font-semibold mb-2">Easy Process</h3>
-                <p className="text-muted-foreground">Simple website commission program - just refer and earn</p>
+                <p className="text-muted-foreground">Introduce a business using the referral form.</p>
               </div>
             </div>
           </div>

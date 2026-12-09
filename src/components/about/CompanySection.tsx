@@ -10,13 +10,10 @@ const CompanySection = () => {
             <div>
               <h2 className="text-3xl font-bold mb-6 text-foreground">Who We Are</h2>
               <p className="text-foreground/80 mb-4">
-                Web Woven was founded with a vision to help businesses thrive in
-                the digital age. We believe in creating websites that not only
-                look beautiful but also drive results.
+                Web Woven helps small businesses establish a professional online presence with clear pricing, responsive design and practical functionality.
               </p>
               <p className="text-foreground/80 mb-6">
-                Our team of experts combines creativity with technical expertise
-                to deliver solutions that exceed expectations.
+                We work with you directly, from the initial brief to launch, so your website reflects your business and its goals.
               </p>
               <Link to="/about-web-woven">
                 <Button className="bg-primary hover:bg-primary-hover">

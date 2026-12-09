@@ -14,36 +14,32 @@ const Index = () => {
   return (
     <div className="min-h-screen bg-background text-foreground">
       <SEOHead 
-        title="Web Woven | Affordable Web Development Services Wolverhampton, UK"
-        description="Professional web development and design services in Wolverhampton. Custom responsive websites, e-commerce solutions, and SEO optimization for small businesses across the UK. Get a quote today!"
+        title="Affordable Web Design Bilston & Wolverhampton | Web Woven"
+        description="Professional small business websites from £149. Web Woven offers responsive web design, e-commerce and bespoke development across the West Midlands and UK."
         keywords="web development Wolverhampton, affordable website design UK, custom website development, small business web design, responsive websites UK, e-commerce development Wolverhampton, SEO-friendly websites, professional web designers West Midlands, local web developers UK, business website creation"
         canonical="https://webwoven.co.uk/"
         structuredData={{
           "@context": "https://schema.org",
-          "@type": "WebDesignCompany",
+          "@type": "ProfessionalService",
           "name": "Web Woven",
           "url": "https://webwoven.co.uk",
           "logo": "https://webwoven.co.uk/lovable-uploads/a1f0e7a0-926a-4724-80d3-4f73fac77153.png",
-          "description": "Professional web development and design services in Wolverhampton, UK",
+          "description": "Affordable web design and development for UK small businesses, based in Bilston, West Midlands",
           "address": {
             "@type": "PostalAddress",
-            "streetAddress": "3 Ward Street",
-            "addressLocality": "Wolverhampton",
-            "postalCode": "WV1 3LT",
+            "streetAddress": "4 Ketley Drive",
+            "addressLocality": "Bilston",
+            "postalCode": "WV14 6AB",
             "addressRegion": "West Midlands",
             "addressCountry": "GB"
           },
-          "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": "52.5870",
-            "longitude": "-2.1288"
-          },
           "telephone": "+447570732244",
-          "email": "bableerajaryal2@gmail.com",
+          "contactPoint": {"@type":"ContactPoint","telephone":"+447570732244","contactType":"sales","url":"https://wa.me/447570732244","availableLanguage":"English"},
+          "email": "sharad@sharadrajaryal.com",
           "priceRange": "££",
           "openingHours": "Mo-Fr 09:00-18:00",
-          "areaServed": ["Wolverhampton", "West Midlands", "Birmingham", "United Kingdom"],
-          "sameAs": ["https://www.linkedin.com/in/sharadraj-aryal-91531b167/"]
+          "areaServed": ["Bilston", "Wolverhampton", "West Midlands", "Birmingham", "United Kingdom"],
+          "sameAs": ["https://sharadrajaryal.com", "https://www.linkedin.com/in/sharadraj-aryal-91531b167/"]
         }}
       />
       <HeroSection />
@@ -104,14 +100,14 @@ const Index = () => {
           <div className="text-center max-w-3xl mx-auto">
             <h2 className="text-4xl font-bold mb-6">Ready to Build Your Website?</h2>
             <p className="text-xl text-muted-foreground mb-8">
-              Let Web Woven Help!
+              Tell us what you need. Message us directly to discuss the right website for your business.
             </p>
             <Button 
               size="lg"
-              onClick={() => navigate('get-a-quote')}
+              onClick={() => window.open("https://wa.me/447570732244?text=Hi%20Web%20Woven%2C%20I%27d%20like%20to%20discuss%20a%20website%20for%20my%20business.", "_blank", "noopener,noreferrer")}
               className="bg-primary hover:bg-primary-hover text-white px-8 py-6 text-lg animate-[pulse_3s_ease-in-out_infinite]"
             >
-              Get Started Today!
+              Discuss your website on WhatsApp
             </Button>
           </div>
         </div>

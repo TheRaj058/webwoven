@@ -9,7 +9,7 @@ const FounderSection = () => {
             <div className="bg-card rounded-lg overflow-hidden shadow-xl">
               <img 
                 src="/lovable-uploads/0b45e1c2-a75d-46f8-9557-5d5db751e837.png" 
-                alt="Founder" 
+                alt="Sharad Raj Aryal, founder of Web Woven" 
                 className="w-full h-full object-cover"
               />
             </div>
@@ -17,9 +17,7 @@ const FounderSection = () => {
               <h2 className="text-3xl font-bold mb-6 text-foreground">Meet Our Founder</h2>
               <h3 className="text-xl font-semibold mb-2 text-foreground">Sharad Raj Aryal</h3>
               <p className="text-foreground/80 mb-6">
-                With over a decade of experience in web development and digital
-                marketing, Sharad founded Web Woven with a mission to help
-                businesses establish a strong online presence.
+                Sharad is a web designer and developer with experience building business websites, online stores and digital platforms. He founded Web Woven to make professional websites more accessible.
               </p>
               <a
                 href="https://www.linkedin.com/in/sharadraj-aryal-91531b167/"

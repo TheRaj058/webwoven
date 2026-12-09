@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Facebook, Instagram, Linkedin, MapPin, Mail, Phone } from "lucide-react";
+import { Facebook, Instagram, Linkedin, MapPin, Mail, MessageCircle } from "lucide-react";
 import NewsletterSignup from "@/components/home/NewsletterSignup";
 
 const Footer = () => {
@@ -10,7 +10,7 @@ const Footer = () => {
           <div>
             <h3 className="text-xl font-bold mb-4">Web Woven</h3>
             <p className="text-muted">
-              Weaving your digital presence with innovative web solutions.
+              Affordable web design and development for small businesses across the UK.
             </p>
           </div>
           <div>
@@ -31,6 +31,7 @@ const Footer = () => {
                   Services
                 </Link>
               </li>
+              <li><Link to="/get-a-quote" className="text-muted hover:text-primary transition-colors">Website Packages</Link></li>
               <li>
                 <Link to="/contact" className="text-muted hover:text-primary transition-colors">
                   Contact
@@ -44,25 +45,25 @@ const Footer = () => {
               <li className="flex items-start space-x-2">
                 <MapPin className="text-muted mt-1" size={18} />
                 <span className="text-muted">
-                  3 Ward Street, Wolverhampton, WV13LT
+                  4 Ketley Drive, Bilston, WV14 6AB
                 </span>
               </li>
               <li className="flex items-center space-x-2">
                 <Mail className="text-muted" size={18} />
                 <a
-                  href="mailto:bableerajaryal2@gmail.com"
+                  href="mailto:sharad@sharadrajaryal.com"
                   className="text-muted hover:text-primary transition-colors"
                 >
-                  bableerajaryal2@gmail.com
+                  sharad@sharadrajaryal.com
                 </a>
               </li>
               <li className="flex items-center space-x-2">
-                <Phone className="text-muted" size={18} />
+                <MessageCircle className="text-muted" size={18} />
                 <a
-                  href="tel:07570732244"
+                  href="https://wa.me/447570732244?text=Hi%20Web%20Woven%2C%20I%27d%20like%20to%20discuss%20a%20website%20for%20my%20business." target="_blank" rel="noopener noreferrer"
                   className="text-muted hover:text-primary transition-colors"
                 >
-                  07570732244
+                  WhatsApp: 07570 732244
                 </a>
               </li>
             </ul>
@@ -77,22 +78,6 @@ const Footer = () => {
               <h5 className="text-sm font-semibold mb-3">Connect With Us</h5>
               <div className="flex space-x-4">
                 <a
-                  href="#"
-                  className="text-muted hover:text-primary transition-colors"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <Facebook size={24} />
-                </a>
-                <a
-                  href="#"
-                  className="text-muted hover:text-primary transition-colors"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <Instagram size={24} />
-                </a>
-                <a
                   href="https://www.linkedin.com/in/sharadraj-aryal-91531b167/"
                   className="text-muted hover:text-primary transition-colors"
                   target="_blank"
@@ -105,11 +90,11 @@ const Footer = () => {
           </div>
         </div>
         <div className="mt-8 pt-8 border-t border-muted/20 text-center text-muted">
-          <p>&copy; 2024 Web Woven. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Web Woven. All rights reserved.</p>
           <p className="mt-2">
             Designed & Developed by{" "}
             <a
-              href="https://sharadrajaryal.wordpress.com"
+              href="https://sharadrajaryal.com"
               target="_blank"
               rel="noopener noreferrer"
               className="text-primary hover:text-primary-hover transition-colors"

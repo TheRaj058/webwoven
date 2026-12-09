@@ -18,7 +18,7 @@ const services = [
   },
   {
     title: "SEO Optimization",
-    description: "Boost your visibility and reach more customers with our expert SEO services. We implement proven strategies to improve your search engine rankings.",
+    description: "Boost your visibility and reach more customers with our expert SEO services. We improve site structure, content and technical foundations to support search visibility.",
     icon: <Search className="w-8 h-8 text-primary group-hover:text-secondary transition-colors duration-300" />,
     gradient: "from-primary/20 via-secondary/10 to-primary/5",
     alt: "Analytics graph representing SEO growth trends",
@@ -39,7 +39,7 @@ const services = [
   },
   {
     title: "Fast Deployment",
-    description: "Quick and efficient deployment of your digital solutions. We ensure your projects go live without delays.",
+    description: "Quick and efficient deployment of your digital solutions. We plan the launch and handover around your requirements.",
     icon: <Rocket className="w-8 h-8 text-primary group-hover:text-secondary transition-colors duration-300" />,
     gradient: "from-secondary/20 via-primary/10 to-secondary/5",
     alt: "Rocket launching symbolizing fast deployment",
@@ -53,8 +53,7 @@ const ServicesSection = () => {
       <div className="container mx-auto px-4 relative">
         <h2 className="text-4xl font-bold text-center mb-4">Our Services</h2>
         <p className="text-xl text-muted text-center mb-12 max-w-2xl mx-auto">
-          Professional web development and design services in Wolverhampton. We create responsive, 
-          SEO-friendly websites that help businesses thrive in the digital world.
+          From Bilston and Wolverhampton to businesses across the UK, we build responsive websites, online stores and tailored digital solutions.
         </p>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {services.map((service, index) => (

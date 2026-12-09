@@ -1,4 +1,4 @@
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, MessageCircle } from "lucide-react";
 import { EnhancedButton } from "@/components/ui/enhanced-button";
 import { Link } from "react-router-dom";
 import { lazy, Suspense, useEffect } from 'react';
@@ -46,11 +46,10 @@ const HeroSection = () => {
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-3xl mx-auto text-center">
           <h1 className="text-4xl md:text-6xl font-bold mb-6 animate-fade-down bg-clip-text text-transparent bg-gradient-to-r from-primary via-secondary to-primary bg-300% animate-gradient-flow shadow-glow">
-            Expert Web Development in Wolverhampton
+            Premium websites. Without the premium price.
           </h1>
           <p className="text-xl text-muted-foreground mb-8">
-            Professional web design and development services. Create a responsive, 
-            SEO-friendly website that drives results for your business.
+            Affordable, professionally designed websites that help small businesses stand out, earn trust and turn visitors into customers.
           </p>
           
           <Suspense fallback={<div className="h-8 bg-accent/20 animate-pulse rounded" />}>
@@ -63,21 +62,21 @@ const HeroSection = () => {
                 size="lg"
                 className="animate-fade-up bg-primary hover:bg-secondary transition-all duration-300 hover:scale-105 hover:animate-glow relative overflow-hidden group w-full sm:w-auto"
               >
-                <span className="relative z-10">Get Started Today</span>
+                <span className="relative z-10">View Website Packages</span>
                 <ArrowRight className="ml-2 relative z-10" size={20} />
                 <div className="absolute inset-0 bg-gradient-to-r from-primary to-secondary opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                 <div className="absolute inset-0 bg-gradient-to-r from-secondary to-primary opacity-0 group-hover:opacity-100 transition-opacity duration-300 animate-gradient-flow" />
               </EnhancedButton>
             </Link>
-            <Link to="/services">
+            <a href="https://wa.me/447570732244?text=Hi%20Web%20Woven%2C%20I%27d%20like%20to%20discuss%20a%20website%20for%20my%20business." target="_blank" rel="noopener noreferrer">
               <EnhancedButton
                 size="lg"
                 variant="outline"
                 className="animate-fade-up transition-all duration-300 hover:scale-105 w-full sm:w-auto"
               >
-                Explore Our Services
+                <MessageCircle className="mr-2 h-5 w-5" /> Chat on WhatsApp
               </EnhancedButton>
-            </Link>
+            </a>
           </div>
         </div>
       </div>

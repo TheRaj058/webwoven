@@ -30,7 +30,7 @@ const handler = async (req: Request): Promise<Response> => {
     // Send email notification to business
     const emailResponse = await resend.emails.send({
       from: "Web Woven Contact <onboarding@resend.dev>",
-      to: ["bableerajaryal2@gmail.com"],
+      to: ["sharad@sharadrajaryal.com"],
       replyTo: email,
       subject: `New Contact Form Submission from ${name}`,
       html: `

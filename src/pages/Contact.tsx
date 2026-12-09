@@ -1,4 +1,4 @@
-import { Mail, MapPin, Phone, ChevronDown, DollarSign, Users, Zap } from "lucide-react";
+import { Mail, MapPin, MessageCircle, ChevronDown, DollarSign, Users, Zap } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -6,14 +6,16 @@ import { useToast } from "@/components/ui/use-toast";
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@/components/ui/collapsible";
 import TelephoneParticles from "@/components/ui/TelephoneParticles";
 import { useState } from "react";
+import { useSearchParams } from "react-router-dom";
 import SEOHead from "@/components/seo/SEOHead";
 
 const Contact = () => {
   const { toast } = useToast();
+  const [searchParams] = useSearchParams();
   const [formData, setFormData] = useState({
     name: "",
     email: "",
-    message: ""
+    message: searchParams.get("plan") ? `I am interested in ${searchParams.get("plan")}.` : ""
   });
   
   const [referralData, setReferralData] = useState({
@@ -94,7 +96,7 @@ const Contact = () => {
       });
       
       toast({
-        title: "✅ Thank you for your referral!",
+        title: "Thank you for your referral",
         description: "Our team will reach out to your contact. If they choose to work with us, you'll receive 10% of the earnings after project completion!",
       });
       
@@ -111,23 +113,23 @@ const Contact = () => {
   return (
     <div className="min-h-screen pt-20 relative">
       <SEOHead 
-        title="Contact Web Woven | Get in Touch for Web Development Wolverhampton"
-        description="Contact Web Woven for professional web development services in Wolverhampton. Get a free quote for your website project. Call 07570732244 or email us today."
+        title="Contact Web Woven | Free Website Consultation"
+        description="Talk to Web Woven about your new website or redesign. Based in Bilston, West Midlands, we offer free consultations for businesses across the UK."
         keywords="contact web developer Wolverhampton, web design quote UK, hire web developer West Midlands, website consultation, free website quote, Wolverhampton web agency contact"
         canonical="https://webwoven.co.uk/contact"
         structuredData={{
           "@context": "https://schema.org",
           "@type": "ContactPage",
           "mainEntity": {
-            "@type": "WebDesignCompany",
+            "@type": "ProfessionalService",
             "name": "Web Woven",
             "telephone": "+447570732244",
-            "email": "bableerajaryal2@gmail.com",
+            "email": "sharad@sharadrajaryal.com",
             "address": {
               "@type": "PostalAddress",
-              "streetAddress": "3 Ward Street",
-              "addressLocality": "Wolverhampton",
-              "postalCode": "WV1 3LT",
+              "streetAddress": "4 Ketley Drive",
+              "addressLocality": "Bilston",
+              "postalCode": "WV14 6AB",
               "addressCountry": "GB"
             }
           }
@@ -139,7 +141,7 @@ const Contact = () => {
           <div className="max-w-3xl mx-auto text-center">
             <h1 className="text-4xl font-bold text-primary mb-6">Contact Us</h1>
             <p className="text-xl text-muted">
-              Get in touch with us to discuss your project.
+              Message us on WhatsApp to discuss your website, or send an enquiry using the form below.
             </p>
           </div>
         </div>
@@ -155,11 +157,11 @@ const Contact = () => {
                   <div className="flex items-start space-x-4">
                     <MapPin className="text-secondary mt-1" size={24} />
                     <div>
-                      <h3 className="font-semibold mb-1">Our Location</h3>
+                      <h3 className="font-semibold mb-1">Business Address</h3>
                       <p className="text-muted">
-                        3 Ward Street
+                        4 Ketley Drive
                         <br />
-                        Wolverhampton, WV13LT
+                        Bilston, WV14 6AB
                       </p>
                     </div>
                   </div>
@@ -168,24 +170,26 @@ const Contact = () => {
                     <div>
                       <h3 className="font-semibold mb-1">Email Us</h3>
                       <a 
-                        href="mailto:bableerajaryal2@gmail.com" 
+                        href="mailto:sharad@sharadrajaryal.com" 
                         className="text-muted hover:text-primary transition-colors"
                       >
-                        bableerajaryal2@gmail.com
+                        sharad@sharadrajaryal.com
                       </a>
                     </div>
                   </div>
                   <div className="flex items-start space-x-4">
-                    <Phone className="text-secondary mt-1" size={24} />
+                    <MessageCircle className="text-secondary mt-1" size={24} />
                     <div>
-                      <h3 className="font-semibold mb-1">Call Us</h3>
-                      <p className="text-muted">07570732244</p>
+                      <h3 className="font-semibold mb-1">Chat on WhatsApp</h3>
+                      <a className="text-primary hover:underline" href="https://wa.me/447570732244?text=Hi%20Web%20Woven%2C%20I%27d%20like%20to%20discuss%20a%20website%20for%20my%20business." target="_blank" rel="noopener noreferrer">07570 732244</a>
                     </div>
                   </div>
                 </div>
               </div>
 
               <div>
+                <Button asChild size="lg" className="w-full mb-6 bg-[#128C4A] text-white hover:bg-[#0D703B]"><a href="https://wa.me/447570732244?text=Hi%20Web%20Woven%2C%20I%27d%20like%20to%20discuss%20a%20website%20for%20my%20business." target="_blank" rel="noopener noreferrer"><MessageCircle className="mr-2 h-5 w-5" /> Message us on WhatsApp</a></Button>
+                <h2 className="text-xl font-semibold mb-4">Prefer email? Send an enquiry</h2>
                 <form onSubmit={handleSubmit} className="space-y-6">
                   <div>
                     <label
@@ -254,7 +258,7 @@ const Contact = () => {
                 Refer & Earn – Get 10% for Every Successful Referral!
               </h2>
               <p className="text-xl text-muted-foreground">
-                💰 Know someone who needs a website? Send them our way and earn 10% of the total project value once we complete their website. No limits, no hassle – just easy earnings!
+                💰 Know someone who needs a website? Send them our way and earn 10% of the total project value once we complete their website. Rewards are subject to the referral terms.
               </p>
             </div>
 
