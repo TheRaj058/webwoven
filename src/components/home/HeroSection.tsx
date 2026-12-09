@@ -49,7 +49,7 @@ const HeroSection = () => {
             Premium websites. Without the premium price.
           </h1>
           <p className="text-xl text-muted-foreground mb-8">
-            Professional websites from £149. Pay for your development when your website is complete, before launch. Domain and hosting are separate.
+            Affordable, professionally designed websites that help small businesses stand out, earn trust and turn visitors into customers.
           </p>
           
           <Suspense fallback={<div className="h-8 bg-accent/20 animate-pulse rounded" />}>
