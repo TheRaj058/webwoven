@@ -6,6 +6,7 @@ import {
 } from "@/components/ui/accordion";
 
 const faqs = [
+  { question: "How can I discuss my website?", answer: "Message us on WhatsApp at 07570 732244 for a free, no-obligation discussion about your business and website requirements. You can also email us or use the enquiry form." },
   { question: "When do I pay for my website?", answer: "We agree the price and scope before development begins. Once your website is complete, you can review it privately. The agreed development fee is payable after completion and approval, before public launch or handover." },
   { question: "Are domain registration and hosting included?", answer: "No. To keep our development prices affordable, customers pay for their own domain registration, renewals and hosting separately. We can help you choose and set up suitable services in your own account." },
   { question: "Do I have to pay monthly for my website?", answer: "There is no monthly development payment. Optional maintenance packages start at £9.99 per month and do not include domain or hosting fees. You can choose whether you need ongoing maintenance." },
