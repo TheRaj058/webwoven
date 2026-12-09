@@ -32,7 +32,7 @@ const HeroSection = () => {
     <section 
       ref={ref}
       id="hero-section" 
-      className="relative min-h-[75vh] py-24 flex items-center overflow-hidden"
+      className="relative min-h-screen flex items-center overflow-hidden"
     >
       <div className="absolute inset-0 bg-gradient-to-r from-primary/20 via-secondary/20 to-primary/20 bg-[length:200%_100%] animate-gradient-flow" />
       <div className="absolute inset-0 bg-dot-pattern opacity-5" />
