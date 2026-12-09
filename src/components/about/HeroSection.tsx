@@ -56,9 +56,9 @@ const HeroSection = () => {
       />
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-3xl mx-auto text-center">
-          <h1 className="text-4xl font-bold text-primary mb-6">Our Story</h1>
+          <h1 className="text-4xl font-bold text-primary mb-6">About Web Woven</h1>
           <p className="text-xl text-foreground/80">
-            Building digital excellence through innovation and dedication.
+            Making professional web design accessible to small businesses.
           </p>
         </div>
       </div>
