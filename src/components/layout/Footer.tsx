@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Facebook, Instagram, Linkedin, MapPin, Mail, Phone } from "lucide-react";
+import { Facebook, Instagram, Linkedin, MapPin, Mail, MessageCircle } from "lucide-react";
 import NewsletterSignup from "@/components/home/NewsletterSignup";
 
 const Footer = () => {
@@ -58,12 +58,12 @@ const Footer = () => {
                 </a>
               </li>
               <li className="flex items-center space-x-2">
-                <Phone className="text-muted" size={18} />
+                <MessageCircle className="text-muted" size={18} />
                 <a
-                  href="tel:07570732244"
+                  href="https://wa.me/447570732244?text=Hi%20Web%20Woven%2C%20I%27d%20like%20to%20discuss%20a%20website%20for%20my%20business." target="_blank" rel="noopener noreferrer"
                   className="text-muted hover:text-primary transition-colors"
                 >
-                  07570732244
+                  WhatsApp: 07570 732244
                 </a>
               </li>
             </ul>
@@ -77,22 +77,6 @@ const Footer = () => {
             <div className="mt-6">
               <h5 className="text-sm font-semibold mb-3">Connect With Us</h5>
               <div className="flex space-x-4">
-                <a
-                  href="#"
-                  className="text-muted hover:text-primary transition-colors"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <Facebook size={24} />
-                </a>
-                <a
-                  href="#"
-                  className="text-muted hover:text-primary transition-colors"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <Instagram size={24} />
-                </a>
                 <a
                   href="https://www.linkedin.com/in/sharadraj-aryal-91531b167/"
                   className="text-muted hover:text-primary transition-colors"
