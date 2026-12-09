@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import { Check, ArrowRight } from "lucide-react";
+import { Check, ArrowRight, MessageCircle } from "lucide-react";
 import SEOHead from "@/components/seo/SEOHead";
 
 const plans = [
@@ -11,8 +11,8 @@ const plans = [
 
 export default function GetAQuote() {
   return (
-    <main className="min-h-screen pt-24 bg-background">
-      <SEOHead title="Website Design Prices from £149 | Web Woven" description="Compare Web Woven’s £149, £299 and £499+ website packages. One-off development fees, optional maintenance, and separately paid domain and hosting." canonical="https://webwoven.co.uk/get-a-quote" />
+    <div className="min-h-screen pt-24 bg-background">
+      <SEOHead structuredData={{"@context":"https://schema.org","@type":"Service","name":"Website design and development","provider":{"@type":"ProfessionalService","name":"Web Woven","url":"https://webwoven.co.uk/"},"areaServed":"United Kingdom","hasOfferCatalog":{"@type":"OfferCatalog","name":"Website development packages","itemListElement":plans.map(plan=>({"@type":"Offer","name":plan.name,"priceSpecification":{"@type":"PriceSpecification","priceCurrency":"GBP",...(plan.name==="Premium"?{minPrice:plan.build}:{price:plan.build})},"description":"One-off development fee; domain and hosting separate."}))}}} title="Website Design Prices from £149 | Web Woven" description="Compare Web Woven’s £149, £299 and £499+ website packages. One-off development fees, optional maintenance, and separately paid domain and hosting." canonical="https://webwoven.co.uk/get-a-quote" />
       <section className="container mx-auto px-4 py-12 md:py-20">
         <div className="max-w-3xl mx-auto text-center">
           <p className="text-primary font-semibold mb-3">Simple, transparent pricing</p>
@@ -28,7 +28,8 @@ export default function GetAQuote() {
               <p className="text-4xl font-bold mt-5">{plan.name === "Premium" && <span className="text-base font-normal">From </span>}£{plan.build}</p>
               <p className="text-sm text-muted-foreground mt-2">One-off development fee. Optional maintenance: £{plan.care}/month.</p>
               <ul className="space-y-3 my-7 flex-1">{plan.features.map(feature => <li key={feature} className="flex gap-2 items-start"><Check className="w-5 h-5 shrink-0 text-primary" />{feature}</li>)}</ul>
-              <Button asChild className="w-full"><Link to={`/contact?plan=${encodeURIComponent(plan.name)}`}>Enquire about {plan.name}<ArrowRight className="ml-2 h-4 w-4" /></Link></Button>
+              <Button asChild className="w-full"><a href={`https://wa.me/447570732244?text=${encodeURIComponent("Hi Web Woven, I am interested in the " + plan.name + " website package. Could we discuss my business requirements?")}`} target="_blank" rel="noopener noreferrer"><MessageCircle className="mr-2 h-4 w-4" /> Discuss {plan.name}</a></Button>
+              <Link className="text-sm text-center text-muted-foreground hover:text-primary mt-3" to={`/contact?plan=${encodeURIComponent(plan.name)}`}>Prefer an enquiry form?</Link>
             </article>
           ))}
         </div>
@@ -39,13 +40,13 @@ export default function GetAQuote() {
         <section className="max-w-5xl mx-auto mt-12 rounded-2xl border bg-card p-6 md:p-10">
           <h2 className="text-2xl font-bold">Need something more bespoke?</h2>
           <p className="text-muted-foreground my-4">Customer portals, dashboards, business management systems and complex online stores are individually quoted. Tell us about your requirements in a free, no-obligation consultation.</p>
-          <Button asChild variant="outline"><Link to="/contact">Discuss your project <ArrowRight className="ml-2 h-4 w-4" /></Link></Button>
+          <Button asChild variant="outline"><a href="https://wa.me/447570732244?text=Hi%20Web%20Woven%2C%20I%27d%20like%20to%20discuss%20a%20website%20for%20my%20business." target="_blank" rel="noopener noreferrer"><MessageCircle className="mr-2 h-4 w-4" /> Discuss your project on WhatsApp</a></Button>
         </section>
         <section className="max-w-5xl mx-auto mt-12">
           <h2 className="text-2xl font-bold mb-5">Built for your business</h2>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">{["Restaurants & takeaways", "Retailers & shops", "Local services & trades", "Startups & growing teams"].map(name => <Link key={name} to={`/contact?plan=${encodeURIComponent(name)}`} className="rounded-xl border p-4 hover:border-primary">{name} <ArrowRight className="inline h-4 w-4" /></Link>)}</div>
         </section>
       </section>
-    </main>
+    </div>
   );
 }
