@@ -34,6 +34,7 @@ const Index = () => {
             "addressCountry": "GB"
           },
           "telephone": "+447570732244",
+          "contactPoint": {"@type":"ContactPoint","telephone":"+447570732244","contactType":"sales","url":"https://wa.me/447570732244","availableLanguage":"English"},
           "email": "sharad@sharadrajaryal.com",
           "priceRange": "££",
           "openingHours": "Mo-Fr 09:00-18:00",
@@ -99,14 +100,14 @@ const Index = () => {
           <div className="text-center max-w-3xl mx-auto">
             <h2 className="text-4xl font-bold mb-6">Ready to Build Your Website?</h2>
             <p className="text-xl text-muted-foreground mb-8">
-              Tell us what you need. We’ll help you choose the right website for your business.
+              Tell us what you need. Message us directly to discuss the right website for your business.
             </p>
             <Button 
               size="lg"
-              onClick={() => navigate('get-a-quote')}
+              onClick={() => window.open("https://wa.me/447570732244?text=Hi%20Web%20Woven%2C%20I%27d%20like%20to%20discuss%20a%20website%20for%20my%20business.", "_blank", "noopener,noreferrer")}
               className="bg-primary hover:bg-primary-hover text-white px-8 py-6 text-lg animate-[pulse_3s_ease-in-out_infinite]"
             >
-              Explore website packages
+              Discuss your website on WhatsApp
             </Button>
           </div>
         </div>
