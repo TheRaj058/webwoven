@@ -15,7 +15,7 @@ const Index = () => {
     <div className="min-h-screen bg-background text-foreground">
       <SEOHead 
         title="Web Woven | Affordable Web Development Services Wolverhampton, UK"
-        description="Professional websites from £149 or £24.99 per month on a 12-month managed plan. Affordable web design for UK small businesses. Get a free consultation."
+        description="Professional websites from £149 with a one-off development fee. Domain and hosting are paid separately. Affordable web design for UK small businesses."
         keywords="web development Wolverhampton, affordable website design UK, custom website development, small business web design, responsive websites UK, e-commerce development Wolverhampton, SEO-friendly websites, professional web designers West Midlands, local web developers UK, business website creation"
         canonical="https://webwoven.co.uk/"
         structuredData={{
@@ -47,7 +47,7 @@ const Index = () => {
         }}
       />
       <HeroSection />
-      <section className="container mx-auto px-4 py-10 text-center"><h2 className="text-3xl font-bold mb-3">A website for every budget</h2><p className="text-muted-foreground mb-5">Starter £149 · Business £299 · Premium from £499. Managed monthly plans available.</p><Button onClick={() => navigate('/get-a-quote')}>Compare packages <ArrowRight className="ml-2 h-4 w-4" /></Button></section>
+      <section className="container mx-auto px-4 py-10 text-center"><h2 className="text-3xl font-bold mb-3">A website for every budget</h2><p className="text-muted-foreground mb-5">Starter £149 · Business £299 · Premium from £499. One-off development fees. Domain and hosting separate.</p><Button onClick={() => navigate('/get-a-quote')}>Compare packages <ArrowRight className="ml-2 h-4 w-4" /></Button></section>
       <ServicesSection />
       <TestimonialCarousel />
       
