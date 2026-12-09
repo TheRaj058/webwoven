@@ -20,7 +20,15 @@ const ProjectsSection = () => {
       image: "/lovable-uploads/6deea71f-df36-4882-89d9-e3dcfaba772a.png", 
       url: "https://www.ajdetailingg.com/",
       alt: "Web development project – AJ Detailing car detailing services website"
-    }
+    },
+    ...[
+      ["Pack Your Joy", "Travel comparison platform for flights, hotels and car hire.", "pack-your-joy", "https://packyourjoy.com"],
+      ["Authentic Hub", "Services marketplace connecting households with tradespeople.", "authentic-hub", "https://authentichub.co.uk"],
+      ["Adil Food Safety", "Website for a food safety training and consultancy business.", "adil-food-safety", "https://www.adilfoodsafety.co.uk"],
+      ["Khalsa Crypto", "Brand website for a blockchain token project.", "khalsa-crypto", "https://khalsacrypto.com"]
+    ].map(([title, description, slug, url], index) => ({
+      id: index + 3, title, description, image: "https://sharadrajaryal.com/work/" + slug + ".webp", url, alt: title + " website project"
+    }))
   ];
 
   return (
@@ -29,15 +37,15 @@ const ProjectsSection = () => {
       <div className="container mx-auto px-4 relative z-10">
         <div className="text-center max-w-3xl mx-auto mb-16">
           <h2 className="text-4xl font-bold mb-6 text-primary">
-            Our Projects – Websites We've Built
+            Selected projects — websites we've built
           </h2>
           <p className="text-xl text-muted-foreground leading-relaxed">
-            Take a look at some of the websites we've created for our clients. We deliver professional, 
+            Explore selected work from our founder's portfolio. We create professional, 
             responsive, and SEO-friendly websites tailored to each business.
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
           {projects.map((project) => (
             <Card 
               key={project.id}
