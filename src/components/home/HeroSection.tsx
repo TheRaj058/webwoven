@@ -1,4 +1,4 @@
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, MessageCircle } from "lucide-react";
 import { EnhancedButton } from "@/components/ui/enhanced-button";
 import { Link } from "react-router-dom";
 import { lazy, Suspense, useEffect } from 'react';
@@ -68,15 +68,15 @@ const HeroSection = () => {
                 <div className="absolute inset-0 bg-gradient-to-r from-secondary to-primary opacity-0 group-hover:opacity-100 transition-opacity duration-300 animate-gradient-flow" />
               </EnhancedButton>
             </Link>
-            <Link to="/contact">
+            <a href="https://wa.me/447570732244?text=Hi%20Web%20Woven%2C%20I%27d%20like%20to%20discuss%20a%20website%20for%20my%20business." target="_blank" rel="noopener noreferrer">
               <EnhancedButton
                 size="lg"
                 variant="outline"
                 className="animate-fade-up transition-all duration-300 hover:scale-105 w-full sm:w-auto"
               >
-                Free Consultation
+                <MessageCircle className="mr-2 h-5 w-5" /> Chat on WhatsApp
               </EnhancedButton>
-            </Link>
+            </a>
           </div>
         </div>
       </div>
