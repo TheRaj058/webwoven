@@ -10,7 +10,7 @@ const Footer = () => {
           <div>
             <h3 className="text-xl font-bold mb-4">Web Woven</h3>
             <p className="text-muted">
-              Weaving your digital presence with innovative web solutions.
+              Affordable web design and development for small businesses across the UK.
             </p>
           </div>
           <div>
@@ -31,6 +31,7 @@ const Footer = () => {
                   Services
                 </Link>
               </li>
+              <li><Link to="/get-a-quote" className="text-muted hover:text-primary transition-colors">Website Packages</Link></li>
               <li>
                 <Link to="/contact" className="text-muted hover:text-primary transition-colors">
                   Contact
@@ -44,16 +45,16 @@ const Footer = () => {
               <li className="flex items-start space-x-2">
                 <MapPin className="text-muted mt-1" size={18} />
                 <span className="text-muted">
-                  3 Ward Street, Wolverhampton, WV13LT
+                  4 Ketley Drive, Bilston, WV14 6AB
                 </span>
               </li>
               <li className="flex items-center space-x-2">
                 <Mail className="text-muted" size={18} />
                 <a
-                  href="mailto:bableerajaryal2@gmail.com"
+                  href="mailto:sharad@sharadrajaryal.com"
                   className="text-muted hover:text-primary transition-colors"
                 >
-                  bableerajaryal2@gmail.com
+                  sharad@sharadrajaryal.com
                 </a>
               </li>
               <li className="flex items-center space-x-2">
@@ -105,11 +106,11 @@ const Footer = () => {
           </div>
         </div>
         <div className="mt-8 pt-8 border-t border-muted/20 text-center text-muted">
-          <p>&copy; 2024 Web Woven. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Web Woven. All rights reserved.</p>
           <p className="mt-2">
             Designed & Developed by{" "}
             <a
-              href="https://sharadrajaryal.wordpress.com"
+              href="https://sharadrajaryal.com"
               target="_blank"
               rel="noopener noreferrer"
               className="text-primary hover:text-primary-hover transition-colors"
