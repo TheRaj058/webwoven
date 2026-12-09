@@ -14,40 +14,34 @@ const Index = () => {
   return (
     <div className="min-h-screen bg-background text-foreground">
       <SEOHead 
-        title="Web Woven | Affordable Web Development Services Wolverhampton, UK"
-        description="Professional websites from £149 with a one-off development fee. Domain and hosting are paid separately. Affordable web design for UK small businesses."
+        title="Affordable Web Design Bilston & Wolverhampton | Web Woven"
+        description="Professional small business websites from £149. Web Woven offers responsive web design, e-commerce and bespoke development across the West Midlands and UK."
         keywords="web development Wolverhampton, affordable website design UK, custom website development, small business web design, responsive websites UK, e-commerce development Wolverhampton, SEO-friendly websites, professional web designers West Midlands, local web developers UK, business website creation"
         canonical="https://webwoven.co.uk/"
         structuredData={{
           "@context": "https://schema.org",
-          "@type": "WebDesignCompany",
+          "@type": "ProfessionalService",
           "name": "Web Woven",
           "url": "https://webwoven.co.uk",
           "logo": "https://webwoven.co.uk/lovable-uploads/a1f0e7a0-926a-4724-80d3-4f73fac77153.png",
-          "description": "Professional web development and design services in Wolverhampton, UK",
+          "description": "Affordable web design and development for UK small businesses, based in Bilston, West Midlands",
           "address": {
             "@type": "PostalAddress",
-            "streetAddress": "3 Ward Street",
-            "addressLocality": "Wolverhampton",
-            "postalCode": "WV1 3LT",
+            "streetAddress": "4 Ketley Drive",
+            "addressLocality": "Bilston",
+            "postalCode": "WV14 6AB",
             "addressRegion": "West Midlands",
             "addressCountry": "GB"
           },
-          "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": "52.5870",
-            "longitude": "-2.1288"
-          },
           "telephone": "+447570732244",
-          "email": "bableerajaryal2@gmail.com",
+          "email": "sharad@sharadrajaryal.com",
           "priceRange": "££",
           "openingHours": "Mo-Fr 09:00-18:00",
-          "areaServed": ["Wolverhampton", "West Midlands", "Birmingham", "United Kingdom"],
-          "sameAs": ["https://www.linkedin.com/in/sharadraj-aryal-91531b167/"]
+          "areaServed": ["Bilston", "Wolverhampton", "West Midlands", "Birmingham", "United Kingdom"],
+          "sameAs": ["https://sharadrajaryal.com", "https://www.linkedin.com/in/sharadraj-aryal-91531b167/"]
         }}
       />
       <HeroSection />
-      <section className="container mx-auto px-4 py-10 text-center"><h2 className="text-3xl font-bold mb-3">A website for every budget</h2><p className="text-muted-foreground mb-5">Starter £149 · Business £299 · Premium from £499. One-off development fees. Domain and hosting separate.</p><Button onClick={() => navigate('/get-a-quote')}>Compare packages <ArrowRight className="ml-2 h-4 w-4" /></Button></section>
       <ServicesSection />
       <TestimonialCarousel />
       
@@ -105,14 +99,14 @@ const Index = () => {
           <div className="text-center max-w-3xl mx-auto">
             <h2 className="text-4xl font-bold mb-6">Ready to Build Your Website?</h2>
             <p className="text-xl text-muted-foreground mb-8">
-              Let Web Woven Help!
+              Tell us what you need. We’ll help you choose the right website for your business.
             </p>
             <Button 
               size="lg"
               onClick={() => navigate('get-a-quote')}
               className="bg-primary hover:bg-primary-hover text-white px-8 py-6 text-lg animate-[pulse_3s_ease-in-out_infinite]"
             >
-              Get Started Today!
+              Explore website packages
             </Button>
           </div>
         </div>
