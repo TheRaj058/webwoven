@@ -10,6 +10,7 @@ import PerformanceMonitor from "./components/performance/PerformanceMonitor";
 import ScrollToTop from "./components/ScrollToTop";
 import Navbar from "./components/layout/Navbar";
 import Footer from "./components/layout/Footer";
+import { MessageCircle } from "lucide-react";
 import Index from "./pages/Index";
 import About from "./pages/About";
 import Services from "./pages/Services";
@@ -43,6 +44,7 @@ const App = () => (
               </Routes>
             </main>
             <Footer />
+            <a href="https://wa.me/447570732244?text=Hi%20Web%20Woven%2C%20I%27d%20like%20to%20discuss%20a%20website%20for%20my%20business." target="_blank" rel="noopener noreferrer" aria-label="Message Web Woven on WhatsApp" className="fixed bottom-5 right-5 z-40 flex items-center gap-2 rounded-full bg-[#128C4A] text-white shadow-lg px-4 py-3 hover:bg-[#0D703B] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary" style={{bottom:"calc(1.25rem + env(safe-area-inset-bottom, 0px))"}}><MessageCircle className="h-6 w-6" aria-hidden="true" /><span className="hidden sm:inline text-sm font-semibold">WhatsApp</span></a>
           </div>
         </BrowserRouter>
         <Analytics />
