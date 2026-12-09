@@ -89,15 +89,6 @@ const ProjectsSection = () => {
           ))}
         </div>
 
-        {/* SEO Keywords Integration */}
-        <div className="sr-only">
-          <h3>Web Development Portfolio Keywords</h3>
-          <p>
-            Professional websites, SEO-friendly websites, responsive web design, 
-            website projects, web development portfolio, custom website development, 
-            business website solutions, modern web design
-          </p>
-        </div>
       </div>
     </section>
   );
