@@ -96,7 +96,7 @@ const Contact = () => {
       });
       
       toast({
-        title: "✅ Thank you for your referral!",
+        title: "Thank you for your referral",
         description: "Our team will reach out to your contact. If they choose to work with us, you'll receive 10% of the earnings after project completion!",
       });
       
@@ -113,23 +113,23 @@ const Contact = () => {
   return (
     <div className="min-h-screen pt-20 relative">
       <SEOHead 
-        title="Contact Web Woven | Get in Touch for Web Development Wolverhampton"
-        description="Contact Web Woven for professional web development services in Wolverhampton. Get a free quote for your website project. Call 07570732244 or email us today."
+        title="Contact Web Woven | Free Website Consultation"
+        description="Talk to Web Woven about your new website or redesign. Based in Bilston, West Midlands, we offer free consultations for businesses across the UK."
         keywords="contact web developer Wolverhampton, web design quote UK, hire web developer West Midlands, website consultation, free website quote, Wolverhampton web agency contact"
         canonical="https://webwoven.co.uk/contact"
         structuredData={{
           "@context": "https://schema.org",
           "@type": "ContactPage",
           "mainEntity": {
-            "@type": "WebDesignCompany",
+            "@type": "ProfessionalService",
             "name": "Web Woven",
             "telephone": "+447570732244",
-            "email": "bableerajaryal2@gmail.com",
+            "email": "sharad@sharadrajaryal.com",
             "address": {
               "@type": "PostalAddress",
-              "streetAddress": "3 Ward Street",
-              "addressLocality": "Wolverhampton",
-              "postalCode": "WV1 3LT",
+              "streetAddress": "4 Ketley Drive",
+              "addressLocality": "Bilston",
+              "postalCode": "WV14 6AB",
               "addressCountry": "GB"
             }
           }
@@ -157,11 +157,11 @@ const Contact = () => {
                   <div className="flex items-start space-x-4">
                     <MapPin className="text-secondary mt-1" size={24} />
                     <div>
-                      <h3 className="font-semibold mb-1">Our Location</h3>
+                      <h3 className="font-semibold mb-1">Business Address</h3>
                       <p className="text-muted">
-                        3 Ward Street
+                        4 Ketley Drive
                         <br />
-                        Wolverhampton, WV13LT
+                        Bilston, WV14 6AB
                       </p>
                     </div>
                   </div>
@@ -170,10 +170,10 @@ const Contact = () => {
                     <div>
                       <h3 className="font-semibold mb-1">Email Us</h3>
                       <a 
-                        href="mailto:bableerajaryal2@gmail.com" 
+                        href="mailto:sharad@sharadrajaryal.com" 
                         className="text-muted hover:text-primary transition-colors"
                       >
-                        bableerajaryal2@gmail.com
+                        sharad@sharadrajaryal.com
                       </a>
                     </div>
                   </div>
@@ -256,7 +256,7 @@ const Contact = () => {
                 Refer & Earn – Get 10% for Every Successful Referral!
               </h2>
               <p className="text-xl text-muted-foreground">
-                💰 Know someone who needs a website? Send them our way and earn 10% of the total project value once we complete their website. No limits, no hassle – just easy earnings!
+                💰 Know someone who needs a website? Send them our way and earn 10% of the total project value once we complete their website. Rewards are subject to the referral terms.
               </p>
             </div>
 
