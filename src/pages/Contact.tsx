@@ -1,4 +1,4 @@
-import { Mail, MapPin, Phone, ChevronDown, DollarSign, Users, Zap } from "lucide-react";
+import { Mail, MapPin, MessageCircle, ChevronDown, DollarSign, Users, Zap } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -141,7 +141,7 @@ const Contact = () => {
           <div className="max-w-3xl mx-auto text-center">
             <h1 className="text-4xl font-bold text-primary mb-6">Contact Us</h1>
             <p className="text-xl text-muted">
-              Book a free, no-obligation consultation or tell us about your project.
+              Message us on WhatsApp to discuss your website, or send an enquiry using the form below.
             </p>
           </div>
         </div>
@@ -178,16 +178,18 @@ const Contact = () => {
                     </div>
                   </div>
                   <div className="flex items-start space-x-4">
-                    <Phone className="text-secondary mt-1" size={24} />
+                    <MessageCircle className="text-secondary mt-1" size={24} />
                     <div>
-                      <h3 className="font-semibold mb-1">Call Us</h3>
-                      <p className="text-muted">07570732244</p>
+                      <h3 className="font-semibold mb-1">Chat on WhatsApp</h3>
+                      <a className="text-primary hover:underline" href="https://wa.me/447570732244?text=Hi%20Web%20Woven%2C%20I%27d%20like%20to%20discuss%20a%20website%20for%20my%20business." target="_blank" rel="noopener noreferrer">07570 732244</a>
                     </div>
                   </div>
                 </div>
               </div>
 
               <div>
+                <Button asChild size="lg" className="w-full mb-6 bg-[#128C4A] text-white hover:bg-[#0D703B]"><a href="https://wa.me/447570732244?text=Hi%20Web%20Woven%2C%20I%27d%20like%20to%20discuss%20a%20website%20for%20my%20business." target="_blank" rel="noopener noreferrer"><MessageCircle className="mr-2 h-5 w-5" /> Message us on WhatsApp</a></Button>
+                <h2 className="text-xl font-semibold mb-4">Prefer email? Send an enquiry</h2>
                 <form onSubmit={handleSubmit} className="space-y-6">
                   <div>
                     <label
