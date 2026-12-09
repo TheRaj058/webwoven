@@ -5,6 +5,8 @@ import {
   EnhancedCardHeader,
   EnhancedCardTitle,
 } from "@/components/ui/enhanced-card";
+import { Link } from "react-router-dom";
+import { Button } from "@/components/ui/button";
 import SEOHead from "@/components/seo/SEOHead";
 
 const Services = () => {
@@ -34,7 +36,7 @@ const Services = () => {
     {
       title: "SEO Optimization",
       icon: Search,
-      description: "Improve your search rankings and online visibility.",
+      description: "Help search engines understand your website and make it easier for customers to find you.",
       features: [
         "Keyword Research",
         "On-Page SEO",
@@ -67,7 +69,7 @@ const Services = () => {
     {
       title: "Fast Deployment",
       icon: Rocket,
-      description: "Quick and efficient deployment of your digital solutions.",
+      description: "Launch your website with a clear handover and a hosting setup that suits your business.",
       features: [
         "Continuous Integration",
         "Automated Testing",
@@ -80,8 +82,8 @@ const Services = () => {
   return (
     <div className="min-h-screen pt-20 bg-background">
       <SEOHead 
-        title="Web Development Services | Web Design, SEO & Digital Marketing | Web Woven"
-        description="Comprehensive web development services in Wolverhampton: custom web design, full-stack development, SEO optimization, digital marketing, and fast deployment. Transform your online presence today."
+        title="Web Design & Development Services | Web Woven"
+        description="Explore affordable website design, e-commerce, SEO and bespoke web development in Bilston, Wolverhampton and across the UK. View our website packages."
         keywords="web design services Wolverhampton, full-stack web development UK, SEO services West Midlands, digital marketing agency, responsive web design, e-commerce development, website maintenance UK, custom web applications, API integration services, mobile-friendly website design"
         canonical="https://webwoven.co.uk/services"
         structuredData={{
@@ -89,7 +91,7 @@ const Services = () => {
           "@type": "Service",
           "serviceType": "Web Development Services",
           "provider": {
-            "@type": "WebDesignCompany",
+            "@type": "ProfessionalService",
             "name": "Web Woven",
             "url": "https://webwoven.co.uk"
           },
@@ -135,7 +137,7 @@ const Services = () => {
               Our Services
             </h1>
             <p className="text-xl text-white/90 animate-fade-up">
-              Comprehensive web solutions tailored to your needs.
+              Practical digital solutions for small businesses, from a first website to a bespoke online platform.
             </p>
           </div>
         </div>
@@ -186,8 +188,9 @@ const Services = () => {
             Ready to Get Started?
           </h2>
           <p className="text-xl mb-8 text-white/90">
-            Let's discuss how we can help grow your business.
+            Find the right website package for your goals and budget.
           </p>
+          <Button asChild size="lg"><Link to="/get-a-quote">View Website Packages</Link></Button>
         </div>
       </section>
     </div>
