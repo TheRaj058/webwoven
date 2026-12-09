@@ -6,6 +6,7 @@ import {
 } from "@/components/ui/accordion";
 
 const faqs = [
+  { question: "How do monthly websites work?", answer: "Your first monthly payment is due before work starts. Hosting and care are included, with a 12-month minimum commitment. Web Woven manages deployment; ownership, transfer and cancellation arrangements are agreed in writing before work begins." },
   {
     question: "What services does Web Woven offer?",
     answer: "Web Woven specializes in web design services, web development services, and SEO optimization services. We create responsive, user-friendly, and mobile-friendly websites tailored to your business needs.",
@@ -24,7 +25,7 @@ const faqs = [
   },
   {
     question: "What is the cost of your services?",
-    answer: "Our pricing depends on the chosen features and services. Visit the Get a Quote page to explore plans like the Lite Pack or Premium Pack and receive a personalized estimate.",
+    answer: "Website development starts at £149, with optional care from £9.99/month. Managed monthly websites start at £24.99/month with a 12-month minimum term. Domain and paid third-party costs are separate.",
   },
   {
     question: "Is the website optimized for mobile devices?",
