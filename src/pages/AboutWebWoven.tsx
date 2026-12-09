@@ -1,17 +1,19 @@
+import SEOHead from "@/components/seo/SEOHead";
 const AboutWebWoven = () => {
   return (
     <div className="min-h-screen pt-20 bg-background">
+      <SEOHead title="Our Approach to Affordable Web Design | Web Woven" description="Discover how Web Woven makes professional websites accessible through clear pricing, responsive design and direct collaboration with small businesses." canonical="https://webwoven.co.uk/about-web-woven" />
       <div className="container mx-auto px-4 py-16">
         <div className="max-w-4xl mx-auto text-center">
           <h1 className="text-4xl font-bold mb-8 text-[#B3FFF0] animate-fade-down">About Web Woven</h1>
           
           <div className="space-y-8 text-foreground/90">
             <p>
-              Web Woven was founded in 2020 with a simple yet powerful vision: to make web development more accessible for businesses of all sizes. It all began when our founder, Sharad Raj Aryal, wanted to create a website for himself. He quickly realized that the available options were either too expensive—ranging into thousands of pounds—or too basic to meet professional needs. This experience inspired the creation of Web Woven, a company dedicated to bridging the gap between affordability and quality in web design.
+              Web Woven was founded by Sharad Raj Aryal to make professional web design accessible to businesses of all sizes. We focus on practical, attractive websites with clear pricing and direct communication.
             </p>
 
             <p>
-              We understand that for many small and medium-sized businesses, spending £2,500 to £6,000 on a website might seem like a significant investment. As a result, some business owners turn to drag-and-drop website builders. While these tools are cost-effective, they often lead to websites that fall short in terms of functionality, design, and user experience. At Web Woven, we believe every business deserves a professional website that not only looks great but also works seamlessly to drive growth.
+              A professional website need not come with a large agency bill. Our one-off development packages start at £149, with domain and hosting costs paid separately by the customer.
             </p>
 
             <section className="py-8">
@@ -21,7 +23,7 @@ const AboutWebWoven = () => {
               </p>
               <ul className="space-y-4 text-left list-disc list-inside">
                 <li>Boost Your Credibility: A sleek, modern website instantly makes your business look more professional and trustworthy.</li>
-                <li>Free Marketing: Your website serves as a platform to promote your products and services without additional advertising costs.</li>
+                <li>A central marketing platform: Give customers a place to explore your products and services.</li>
                 <li>Reach New Customers: With an online presence, you can tap into customer bases that were previously out of reach.</li>
                 <li>Understand Your Customers: By integrating analytics, your website can help you learn more about your audience's preferences and behavior.</li>
               </ul>
@@ -35,8 +37,8 @@ const AboutWebWoven = () => {
               <ul className="space-y-4 text-left list-disc list-inside">
                 <li>Custom Web Development: Websites designed to reflect your brand identity and business goals.</li>
                 <li>E-commerce Solutions: Sell your products online with secure and user-friendly platforms.</li>
-                <li>Mobile Optimization: Ensure your website looks and works perfectly on all devices.</li>
-                <li>Search Engine Optimization (SEO): Boost your website's visibility on search engines to attract more traffic.</li>
+                <li>Mobile Optimization: Ensure your website is designed to work across mobile, tablet and desktop.</li>
+                <li>Search Engine Optimization (SEO): Build a stronger foundation for search visibility.</li>
                 <li>Ongoing Support: From minor updates to major changes, we're here to help your website evolve as your business grows.</li>
               </ul>
             </section>
@@ -52,7 +54,7 @@ const AboutWebWoven = () => {
             </section>
 
             <p className="text-xl font-semibold text-[#B3FFF0]">
-              Ready to take your business to the next level? Let Web Woven weave your digital presence into something extraordinary.
+              Ready to build your website? Get in touch for a free consultation.
             </p>
           </div>
         </div>
