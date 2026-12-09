@@ -12,7 +12,7 @@ const plans = [
 export default function GetAQuote() {
   return (
     <main className="min-h-screen pt-24 bg-background">
-      <SEOHead title="Affordable Website Pricing from £149 | Web Woven" description="Professional websites from £149 with a one-off development fee payable after completion and before launch. Domain and hosting are paid separately by the customer." canonical="https://webwoven.co.uk/get-a-quote" />
+      <SEOHead title="Website Design Prices from £149 | Web Woven" description="Compare Web Woven’s £149, £299 and £499+ website packages. One-off development fees, optional maintenance, and separately paid domain and hosting." canonical="https://webwoven.co.uk/get-a-quote" />
       <section className="container mx-auto px-4 py-12 md:py-20">
         <div className="max-w-3xl mx-auto text-center">
           <p className="text-primary font-semibold mb-3">Simple, transparent pricing</p>
