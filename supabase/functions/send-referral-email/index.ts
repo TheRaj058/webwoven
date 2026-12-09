@@ -40,7 +40,7 @@ const handler = async (req: Request): Promise<Response> => {
     // Send referral notification to business
     const emailResponse = await resend.emails.send({
       from: "Web Woven Referrals <onboarding@resend.dev>",
-      to: ["bableerajaryal2@gmail.com"],
+      to: ["sharad@sharadrajaryal.com"],
       replyTo: referrerEmail,
       subject: `New Referral Submission - ${referredName}`,
       html: `
