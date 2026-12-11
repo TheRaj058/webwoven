@@ -18,8 +18,8 @@ const EnhancedCard = React.forwardRef<
     className={cn(
       "relative overflow-hidden transition-all duration-300",
       "hover:shadow-xl hover:scale-[1.01]",
-      "bg-gradient-to-b from-white to-gray-50/50",
-      "border border-gray-200/50",
+      "bg-card",
+      "border border-white/10",
       "backdrop-blur-sm",
       className
     )}
@@ -47,7 +47,7 @@ const EnhancedCardFooter = React.forwardRef<
   <BaseCardFooter
     ref={ref}
     className={cn(
-      "relative z-10 border-t border-gray-100 bg-gray-50/50 backdrop-blur-sm",
+      "relative z-10 border-t border-white/10 bg-card backdrop-blur-sm",
       className
     )}
     {...props}
@@ -62,7 +62,7 @@ const EnhancedCardTitle = React.forwardRef<
   <BaseCardTitle
     ref={ref}
     className={cn(
-      "text-2xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent",
+      "text-xl font-semibold text-card-foreground",
       className
     )}
     {...props}

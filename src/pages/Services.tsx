@@ -1,10 +1,4 @@
 import { Check, Code, Paintbrush, Search, Globe, Rocket, LineChart } from "lucide-react";
-import {
-  EnhancedCard,
-  EnhancedCardContent,
-  EnhancedCardHeader,
-  EnhancedCardTitle,
-} from "@/components/ui/enhanced-card";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import SEOHead from "@/components/seo/SEOHead";
@@ -108,44 +102,8 @@ const Services = () => {
           }
         }}
       />
-      <section className="ww-page-hero"><div className="ww-wrap"><span className="ww-tag">OUR SERVICES</span><h1>Built around<br/><em>your business.</em></h1><p>Practical digital solutions for small businesses, from a first website to a bespoke online platform.</p></div></section>
-      {/* Services Grid */}
-      <section className="py-20">
-        <div className="container mx-auto px-4">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {services.map((service, index) => (
-              <EnhancedCard
-                key={index}
-                className="group hover:translate-y-[-4px] transition-all duration-300 bg-card backdrop-blur-sm"
-              >
-                <EnhancedCardHeader>
-                  <div className="flex items-center space-x-3 mb-4">
-                    <service.icon className="w-8 h-8 text-foreground " />
-                    <EnhancedCardTitle className="text-foreground ">
-                      {service.title}
-                    </EnhancedCardTitle>
-                  </div>
-                  <p className="text-[#b5b5b5]">{service.description}</p>
-                </EnhancedCardHeader>
-                <EnhancedCardContent>
-                  <ul className="space-y-3">
-                    {service.features.map((feature, featureIndex) => (
-                      <li
-                        key={featureIndex}
-                        className="flex items-center text-[#b5b5b5]  transition-transform duration-300"
-                      >
-                        <Check className="text-foreground mr-2 flex-shrink-0" size={20} />
-                        {feature}
-                      </li>
-                    ))}
-                  </ul>
-                </EnhancedCardContent>
-              </EnhancedCard>
-            ))}
-          </div>
-        </div>
-      </section>
-
+      <section className="ww-page-hero"><div className="ww-wrap"><span className="ww-tag">OUR SERVICES</span><h1>Services built around your business.</h1><p>Practical digital solutions for small businesses, from a first website to a bespoke online platform.</p></div></section>
+      <section className="ww-wrap ww-section"><div className="ww-capability-list">{services.map((service,index)=><article key={service.title} className="ww-capability"><div className="ww-capability-icon"><service.icon size={25}/><span className="ww-tag">0{index+1}</span></div><div><h2>{service.title}</h2><p>{service.description}</p></div><ul>{service.features.map(feature=><li key={feature}><Check size={15}/>{feature}</li>)}</ul><Link to={"/contact?plan="+encodeURIComponent(service.title)} className="ww-capability-link">Discuss this service <span aria-hidden="true">↗</span></Link></article>)}</div></section>
       {/* CTA Section */}
       <section className="py-20 bg-card relative overflow-hidden">
         <div className="absolute inset-0 bg-dot-pattern opacity-10" />
