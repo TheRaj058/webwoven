@@ -1,21 +1,28 @@
 import { useState } from "react";
-import { ArrowRight, ArrowUpRight, MessageCircle, Check, Globe, ShoppingBag, CalendarDays, LayoutGrid } from "lucide-react";
+import { ArrowRight, ArrowUpRight, MessageCircle, Plus, Minus } from "lucide-react";
 import { Link } from "react-router-dom";
 
-const options=[
- {name:"Business website",icon:Globe,headline:"Make a brilliant first impression.",description:"A professional home for your business, designed to turn interest into enquiries.",features:["Custom design","Mobile-friendly","Enquiry forms"],plan:"Starter",price:"£149",path:"/get-a-quote",style:"business"},
- {name:"Online store",icon:ShoppingBag,headline:"Turn browsers into buyers.",description:"Give your products a beautifully designed storefront and a straightforward buying journey.",features:["Product catalogue","Checkout planning","Mobile shopping"],plan:"Premium",price:"£499+",path:"/get-a-quote",style:"store"},
- {name:"Booking website",icon:CalendarDays,headline:"Make it easier to book you.",description:"A clear, professional website with a booking journey tailored to your services.",features:["Service pages","Booking integration","Customer enquiries"],plan:"Bespoke",price:"Let's talk",path:"/contact",style:"booking"},
- {name:"Custom platform",icon:LayoutGrid,headline:"Build the way you work.",description:"A tailored digital solution for processes that don't fit an off-the-shelf website.",features:["Custom workflows","API integrations","Scalable architecture"],plan:"Bespoke",price:"Let's talk",path:"/contact",style:"platform"}
+const chapters=[
+ {label:"Make it yours",heading:"Identity, not a template.",copy:"A website that reflects what makes your business different.",mark:"Aa",kind:"identity"},
+ {label:"Make it work",heading:"Built for real people.",copy:"Every interaction has a purpose, from the first visit to the next enquiry.",mark:"",kind:"experience"},
+ {label:"Make it grow",heading:"Ready for what comes next.",copy:"A strong digital foundation that can evolve alongside your business.",mark:"",kind:"growth"}
 ];
+
 export default function HeroSection(){
- const [selected,setSelected]=useState(0);
- const item=options[selected];const Icon=item.icon;
- return <section className="ww-home-hero ww-brief-hero" id="hero-section"><div className="ww-orbit" aria-hidden="true"/><div className="ww-wrap">
- <div className="ww-brief-intro"><p className="ww-tag"><i/> INDEPENDENT DIGITAL STUDIO · UK</p><h1>Better websites.<br/><em>Better business.</em></h1><p className="ww-lead">From your first website to your next big idea. We design and develop digital experiences that make your business easier to find, trust and choose.</p><div className="ww-actions"><Link className="ww-primary" to="/get-a-quote">Explore our packages <ArrowRight size={18}/></Link><a className="ww-outline" href="https://wa.me/447570732244" target="_blank" rel="noopener noreferrer"><MessageCircle size={17}/> Let's talk</a></div></div>
- <div className="ww-brief-tool"><div className="ww-brief-toolbar"><div><span className="ww-tag">YOUR NEXT PROJECT</span><h2>What would you like to build?</h2></div><span className="ww-brief-step">01 — Explore</span></div>
- <div className="ww-brief-options" role="group" aria-label="Choose the type of website">{options.map((o,i)=><button key={o.name} aria-pressed={selected===i} onClick={()=>setSelected(i)}><o.icon size={19}/><span>{o.name}</span><ArrowUpRight size={14}/></button>)}</div>
- <div className="ww-brief-result" aria-live="polite"><div className="ww-brief-copy" key={item.name}><div className="ww-brief-icon"><Icon size={25}/></div><h3>{item.headline}</h3><p>{item.description}</p><ul>{item.features.map(feature=><li key={feature}><Check size={15}/>{feature}</li>)}</ul></div><div className="ww-brief-price"><span className="ww-tag">{item.plan.toUpperCase()} PACKAGE</span><strong>{item.price}</strong><p>{item.plan==="Bespoke"?"Tailored quotation based on your requirements.":"Development from the amount shown. Hosting and domain separate."}</p><Link className="ww-primary" to={item.path}>{item.plan==="Bespoke"?"Discuss your project":"View package details"} <ArrowRight size={16}/></Link></div></div></div>
- <div className="ww-brief-foot"><span>Clear pricing. Direct communication. Pay after completion and approval.</span><Link to="/business-launch">Starting a new business? <span>Plan your launch <ArrowUpRight size={15}/></span></Link></div>
- </div></section>
+ const [active,setActive]=useState(0);
+ return <section className="ww-home-hero ww-editorial-hero" id="hero-section">
+ <div className="ww-wrap">
+  <div className="ww-ed-top"><p className="ww-tag"><i/> WEB DESIGN &amp; DEVELOPMENT STUDIO</p><span className="ww-tag ww-ed-location">WEST MIDLANDS · UNITED KINGDOM</span></div>
+  <div className="ww-ed-main"><div className="ww-ed-heading"><h1>The internet is<br className="ww-desktop-break"/> your <em>shop window.</em></h1><p>Make it worth looking through.</p></div><div className="ww-ed-aside"><p>We build thoughtful, distinctive websites for ambitious small businesses. From the first conversation to launch, we make the complicated parts simple.</p><Link to="/get-a-quote" className="ww-primary">Let's build your website <ArrowUpRight size={18}/></Link><a href="https://wa.me/447570732244" target="_blank" rel="noopener noreferrer" className="ww-ed-chat"><MessageCircle size={16}/> Talk to us on WhatsApp</a></div></div>
+  <div className="ww-ed-canvas"><div className="ww-ed-art" aria-hidden="true">
+  <svg viewBox="0 0 900 360" preserveAspectRatio="xMidYMid slice" className="ww-ed-svg"><defs><linearGradient id="ww-plane" x1="0" y1="0" x2="1" y2="1"><stop stopColor="#164e43"/><stop offset="1" stopColor="#0b211d"/></linearGradient><linearGradient id="ww-edge" x1="0" y1="0" x2="1" y2="1"><stop stopColor="#9fffe6"/><stop offset="1" stopColor="#126658"/></linearGradient><pattern id="ww-grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#ffffff" strokeOpacity=".055"/></pattern></defs><rect width="900" height="360" fill="#202b28"/><rect width="900" height="360" fill="url(#ww-grid)"/><g className={"ww-ed-diagram "+chapters[active].kind}>
+  <g className="ww-ed-plane plane-back"><path d="M255 85L590 35 760 160 425 215Z" fill="#18332c" stroke="#49796a"/><path d="M255 85V100L425 230 760 175V160" fill="#101f1b" stroke="#49796a"/><path d="M290 98L587 54 725 158 429 203Z" fill="none" stroke="#00bfa6" strokeOpacity=".45"/></g>
+  <g className="ww-ed-plane plane-mid"><path d="M208 145L543 95 713 220 378 275Z" fill="url(#ww-plane)" stroke="url(#ww-edge)"/><path d="M208 145V160L378 290 713 235V220" fill="#112c25" stroke="#398573"/><path d="M255 151L533 109 667 210 389 253Z" fill="none" stroke="#74cfb3" strokeOpacity=".5"/><path d="M285 167L560 126M310 187L585 146M335 207L610 166M360 227L635 186" stroke="#74cfb3" strokeOpacity=".32"/></g>
+  <g className="ww-ed-plane plane-front"><path d="M160 205L495 155 665 280 330 335Z" fill="#17473b" stroke="url(#ww-edge)"/><path d="M160 205V220L330 350 665 295V280" fill="#0b2921" stroke="#398573"/><path d="M199 210L488 167 626 270 337 315Z" fill="#12392e" stroke="#2d8a72"/><path d="M227 228L407 201M247 243L378 223M269 259L356 246" stroke="#9ad7c3" strokeWidth="3" strokeLinecap="round"/><path d="M435 218L488 210 553 258 500 266Z" fill="#ff9f43" fillOpacity=".85"/></g>
+  <path className="ww-ed-connection" d="M92 136H155L245 166M722 70H792V125M729 298H813" fill="none" stroke="#7ccdb2" strokeDasharray="4 7" opacity=".7"/><circle cx="92" cy="136" r="3" fill="#ff9f43"/><circle cx="792" cy="125" r="3" fill="#ff9f43"/><circle cx="813" cy="298" r="3" fill="#ff9f43"/>
+  </g></svg>
+  <div className="ww-ed-art-index"><span>THE DIGITAL<br/>FOUNDATION</span><span>0{active+1} — 03</span></div>
+  </div><div className="ww-ed-steps"><p className="ww-tag">THREE THINGS WE BELIEVE IN</p>{chapters.map((c,i)=><div key={c.label} className={"ww-ed-step "+(active===i?"active":"")}><button type="button" aria-expanded={active===i} onClick={()=>setActive(i)}><span className="ww-ed-number">0{i+1}</span><strong>{c.label}</strong>{active===i?<Minus size={17}/>:<Plus size={17}/>}</button>{active===i&&<div className="ww-ed-detail"><h3>{c.heading}</h3><p>{c.copy}</p></div>}</div>)}</div></div>
+ <div className="ww-ed-bottom"><span>From £149 <i/> Clear, one-off development fees <i/> Pay after approval</span><Link to="/business-launch">Starting from scratch? <b>Plan your business <ArrowRight size={15}/></b></Link></div>
+ </div></section>;
 }
