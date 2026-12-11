@@ -1,5 +1,3 @@
-import { Button } from "@/components/ui/button";
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { ExternalLink } from "lucide-react";
 import LazyImage from "@/components/ui/lazy-image";
 
@@ -32,66 +30,18 @@ const ProjectsSection = () => {
   ];
 
   return (
-    <section className="py-20 bg-background relative overflow-hidden">
-      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-primary/5 to-transparent" />
-      <div className="container mx-auto px-4 relative z-10">
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 className="text-4xl font-bold mb-6 text-primary">
-            Selected projects — websites we've built
-          </h2>
-          <p className="text-xl text-muted-foreground leading-relaxed">
-            Explore selected work from our founder's portfolio. We create professional, 
-            responsive, and SEO-friendly websites tailored to each business.
-          </p>
-        </div>
-
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
-          {projects.map((project) => (
-            <Card 
-              key={project.id}
-              className="group bg-card/50 backdrop-blur-sm border-border/50 hover:border-primary/50 transition-all duration-300 hover:shadow-xl hover:scale-[1.02] overflow-hidden"
-            >
-              <div className="aspect-video overflow-hidden">
-                <LazyImage
-                  src={project.image}
-                  alt={project.alt}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                  fallback="/placeholder.svg"
-                />
-              </div>
-              
-              <CardHeader>
-                <CardTitle className="text-2xl font-bold text-primary group-hover:text-primary/80 transition-colors">
-                  {project.title}
-                </CardTitle>
-                <CardDescription className="text-muted-foreground">
-                  {project.description}
-                </CardDescription>
-              </CardHeader>
-              
-              <CardContent className="pt-0">
-                <Button 
-                  asChild
-                  className="w-full bg-primary hover:bg-primary/90 text-white transition-all duration-300 group-hover:shadow-lg"
-                >
-                  <a 
-                    href={project.url} 
-                    target="_blank" 
-                    rel="noopener noreferrer"
-                    className="flex items-center justify-center"
-                  >
-                    View Website
-                    <ExternalLink className="ml-2 h-4 w-4" />
-                  </a>
-                </Button>
-              </CardContent>
-            </Card>
-          ))}
-        </div>
-
-      </div>
+    <section id="selected-work" className="ww-work">
+      <div className="ww-work-head"><div><span className="ww-kicker">02 / SELECTED WORK</span><h2>Different businesses.<br/>One standard.</h2></div><p>A selection of digital experiences from our founder's portfolio, built around the needs of each business.</p></div>
+      <div className="ww-work-grid">{projects.map((project,i)=>(
+        <article key={project.id} className="ww-project">
+          <a className="ww-project-image" href={project.url} target="_blank" rel="noopener noreferrer" aria-label={`Visit ${project.title}`}>
+            <LazyImage src={project.image} alt={project.alt} className="w-full h-full object-cover object-top" fallback="/placeholder.svg" />
+            <span className="ww-project-open"><ExternalLink size={21}/></span>
+          </a>
+          <div className="ww-project-info"><span className="ww-kicker">{String(i+1).padStart(2,'0')} / PROJECT</span><h3>{project.title}</h3><p>{project.description}</p></div>
+        </article>
+      ))}</div>
     </section>
   );
 };
-
 export default ProjectsSection;
