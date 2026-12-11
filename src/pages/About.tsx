@@ -5,7 +5,7 @@ import SEOHead from "@/components/seo/SEOHead";
 
 const About = () => {
   return (
-    <div className="min-h-screen pt-20">
+    <div className="ww-subpage min-h-screen pt-20">
       <SEOHead 
         title="About Web Woven | Web Development Company Wolverhampton"
         description="Learn about Web Woven - a professional web development company in Wolverhampton founded by Sharad Raj Aryal. We create affordable, custom websites for small businesses across the UK."

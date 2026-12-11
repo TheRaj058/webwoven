@@ -4,7 +4,6 @@ import { Input } from "@/components/ui/input";
 import { useToast } from "@/components/ui/use-toast";
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@/components/ui/collapsible";
 import { ChevronDown, DollarSign, Users, Zap, Target, Briefcase } from "lucide-react";
-import DollarParticles from "@/components/ui/DollarParticles";
 import SEOHead from "@/components/seo/SEOHead";
 
 const ReferAndEarn = () => {
@@ -49,14 +48,14 @@ const ReferAndEarn = () => {
       });
       
       toast({
-        title: "✅ Thanks for your referral!",
+        title: "Thanks for your referral!",
         description: "If they choose to work with us, we'll notify you and pay you 10% once the project is completed.",
       });
       
     } catch (error) {
       console.error("Error sending referral:", error);
       toast({
-        title: "❌ Something went wrong",
+        title: "Something went wrong",
         description: "There was an error submitting your referral. Please try again.",
         variant: "destructive",
       });
@@ -64,22 +63,22 @@ const ReferAndEarn = () => {
   };
 
   return (
-    <div className="min-h-screen pt-20">
+    <div className="ww-subpage min-h-screen pt-20">
       <SEOHead 
         title="Website Referral Programme | Earn 10% | Web Woven"
         description="Refer a business to Web Woven and earn 10% on eligible completed, fully paid website projects. Read the referral terms and submit an introduction."
         canonical="https://webwoven.co.uk/refer-and-earn"
       />
       {/* Hero Section */}
-      <section className="py-20 bg-gradient-to-b from-background to-accent/20 relative overflow-hidden">
-        <DollarParticles />
+      <section className="ww-page-hero">
+
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
             <h1 className="text-4xl md:text-5xl font-bold text-primary mb-6">
-              🎉 Refer & Earn with Web Woven – Get 10% Commission!
+              Refer & Earn with Web Woven – Get 10% Commission!
             </h1>
             <p className="text-xl text-muted-foreground mb-8 leading-relaxed">
-              💰 Know someone who needs a website? Refer them to Web Woven, and if we close the deal, you'll earn 10% of the revenue from that project.<br />
+              Know someone who needs a website? Refer them to Web Woven, and if we close the deal, you'll earn 10% of the revenue from that project.<br />
               <span className="font-semibold text-primary">Rewards are subject to the programme terms below.</span>
             </p>
             
@@ -123,7 +122,7 @@ const ReferAndEarn = () => {
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
             <div className="text-center mb-12">
-              <h2 className="text-3xl font-bold text-primary mb-4">📄 Start Your Referral</h2>
+              <h2 className="text-3xl font-bold text-primary mb-4">Start Your Referral</h2>
               <p className="text-lg text-muted-foreground">Join our web development referral program and start earning today!</p>
             </div>
 

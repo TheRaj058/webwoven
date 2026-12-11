@@ -46,48 +46,5 @@ const services = [
   },
 ];
 
-const ServicesSection = () => {
-  return (
-    <section className="py-20 relative" id="services">
-      <div className="absolute inset-0 bg-dot-pattern opacity-5" />
-      <div className="container mx-auto px-4 relative">
-        <h2 className="text-4xl font-bold text-center mb-4">Our Services</h2>
-        <p className="text-xl text-muted text-center mb-12 max-w-2xl mx-auto">
-          From Bilston and Wolverhampton to businesses across the UK, we build responsive websites, online stores and tailored digital solutions.
-        </p>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {services.map((service, index) => (
-            <div
-              key={index}
-              className="group p-8 bg-card rounded-xl shadow-lg hover:shadow-xl transition-all duration-500 relative overflow-hidden"
-            >
-              <div className={`absolute inset-0 bg-gradient-to-br ${service.gradient} opacity-20 group-hover:opacity-30 transition-opacity duration-500`} />
-              
-              <div className="relative z-10">
-                <div className="mb-6 p-4 bg-accent rounded-lg inline-block">
-                  {service.icon}
-                </div>
-                <h3 className="text-2xl font-semibold mb-4 group-hover:text-primary transition-colors">
-                  {service.title}
-                </h3>
-                <p className="text-muted mb-6">
-                  {service.description}
-                </p>
-                <Link
-                  to="/services"
-                  className="text-primary hover:text-secondary transition-colors inline-flex items-center group"
-                  aria-label={`Learn more about our ${service.title} services`}
-                >
-                  Learn More{" "}
-                  <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
-                </Link>
-              </div>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-};
-
+const ServicesSection = () => <section id="services" className="ww-wrap ww-section"><div className="ww-section-head"><div><span className="ww-tag">02 / WHAT WE DO</span><h2>Everything your website needs.</h2></div><p>Practical digital services for businesses in Wolverhampton, Bilston and across the UK.</p></div><div className="ww-service-rows">{services.map((service,i)=><Link to="/services" key={service.title}><span className="ww-tag">0{i+1}</span><div><h3>{service.title}</h3><p>{service.description}</p></div><ArrowRight size={22}/></Link>)}</div></section>;
 export default ServicesSection;

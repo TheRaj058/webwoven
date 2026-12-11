@@ -4,7 +4,6 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/components/ui/use-toast";
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@/components/ui/collapsible";
-import TelephoneParticles from "@/components/ui/TelephoneParticles";
 import { useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import SEOHead from "@/components/seo/SEOHead";
@@ -60,14 +59,14 @@ const Contact = () => {
       setFormData({ name: "", email: "", message: "" });
       
       toast({
-        title: "✅ Your message has been sent successfully!",
+        title: "Your message has been sent successfully!",
         description: "We'll get back to you soon.",
       });
       
     } catch (error) {
       console.error("Error sending message:", error);
       toast({
-        title: "❌ Something went wrong",
+        title: "Something went wrong",
         description: "Please try again later.",
         variant: "destructive",
       });
@@ -111,7 +110,7 @@ const Contact = () => {
   };
 
   return (
-    <div className="min-h-screen pt-20 relative">
+    <div className="ww-subpage min-h-screen pt-20 relative">
       <SEOHead 
         title="Contact Web Woven | Free Website Consultation"
         description="Talk to Web Woven about your new website or redesign. Based in Bilston, West Midlands, we offer free consultations for businesses across the UK."
@@ -135,11 +134,11 @@ const Contact = () => {
           }
         }}
       />
-      <section className="py-20 bg-background relative overflow-hidden">
-        <TelephoneParticles />
+      <section className="ww-page-hero">
+
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-3xl mx-auto text-center">
-            <h1 className="text-4xl font-bold text-primary mb-6">Contact Us</h1>
+            <h1 className="ww-page-title">Let’s talk about your business.</h1>
             <p className="text-xl text-muted">
               Message us on WhatsApp to discuss your website, or send an enquiry using the form below.
             </p>
@@ -258,7 +257,7 @@ const Contact = () => {
                 Refer & Earn – Get 10% for Every Successful Referral!
               </h2>
               <p className="text-xl text-muted-foreground">
-                💰 Know someone who needs a website? Send them our way and earn 10% of the total project value once we complete their website. Rewards are subject to the referral terms.
+                Know someone who needs a website? Send them our way and earn 10% of the total project value once we complete their website. Rewards are subject to the referral terms.
               </p>
             </div>
 

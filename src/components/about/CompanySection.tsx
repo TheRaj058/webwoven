@@ -5,10 +5,10 @@ const CompanySection = () => {
   return (
     <section className="py-20 bg-accent">
       <div className="container mx-auto px-4">
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
-              <h2 className="text-3xl font-bold mb-6 text-foreground">Who We Are</h2>
+              <h2 className="text-4xl font-semibold tracking-tight mb-6 text-foreground">Who We Are</h2>
               <p className="text-foreground/80 mb-4">
                 Web Woven helps small businesses establish a professional online presence with clear pricing, responsive design and practical functionality.
               </p>
@@ -21,7 +21,7 @@ const CompanySection = () => {
                 </Button>
               </Link>
             </div>
-            <div className="bg-card rounded-lg overflow-hidden shadow-xl">
+            <div className="bg-card rounded-xl overflow-hidden ">
               <img 
                 src="/lovable-uploads/2721ffb5-109b-4d80-9419-841f6f5004c4.png" 
                 alt="Web Woven Logo" 

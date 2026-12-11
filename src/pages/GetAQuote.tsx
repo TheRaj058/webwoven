@@ -11,21 +11,21 @@ const plans = [
 
 export default function GetAQuote() {
   return (
-    <div className="min-h-screen pt-24 bg-background">
+    <div className="ww-subpage min-h-screen pt-24 bg-background">
       <SEOHead structuredData={{"@context":"https://schema.org","@type":"Service","name":"Website design and development","provider":{"@type":"ProfessionalService","name":"Web Woven","url":"https://webwoven.co.uk/"},"areaServed":"United Kingdom","hasOfferCatalog":{"@type":"OfferCatalog","name":"Website development packages","itemListElement":plans.map(plan=>({"@type":"Offer","name":plan.name,"priceSpecification":{"@type":"PriceSpecification","priceCurrency":"GBP",...(plan.name==="Premium"?{minPrice:plan.build}:{price:plan.build})},"description":"One-off development fee; domain and hosting separate."}))}}} title="Website Design Prices from £149 | Web Woven" description="Compare Web Woven’s £149, £299 and £499+ website packages. One-off development fees, optional maintenance, and separately paid domain and hosting." canonical="https://webwoven.co.uk/get-a-quote" />
       <section className="container mx-auto px-4 py-12 md:py-20">
         <div className="max-w-3xl mx-auto text-center">
           <p className="text-primary font-semibold mb-3">Simple, transparent pricing</p>
-          <h1 className="text-4xl md:text-6xl font-bold mb-5">Premium websites. Without the premium price.</h1>
+          <h1 className="ww-page-title mb-5">Premium websites. Without the premium price.</h1>
           <p className="text-lg text-muted-foreground">One simple development fee. Pay when your website is complete and approved, before launch or handover.</p>
           <p className="text-sm text-muted-foreground mt-4">Domain and hosting are paid separately by you. Monthly maintenance is entirely optional.</p>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-5 max-w-6xl mx-auto mt-10">
           {plans.map((plan) => (
-            <article key={plan.name} className={`flex flex-col rounded-2xl border bg-card p-6 ${plan.name === "Business" ? "border-primary shadow-lg" : "border-border"}`}>
+            <article key={plan.name} className={`flex flex-col rounded-xl border bg-card p-7 ${plan.name === "Business" ? "border-primary" : "border-border"}`}>
               <h2 className="text-2xl font-bold">{plan.name}</h2>
               <p className="text-sm text-muted-foreground mt-2 min-h-[3rem]">{plan.description}</p>
-              <p className="text-4xl font-bold mt-5">{plan.name === "Premium" && <span className="text-base font-normal">From </span>}£{plan.build}</p>
+              <p className="text-5xl font-semibold tracking-tight mt-5">{plan.name === "Premium" && <span className="text-base font-normal">From </span>}£{plan.build}</p>
               <p className="text-sm text-muted-foreground mt-2">One-off development fee. Optional maintenance: £{plan.care}/month.</p>
               <ul className="space-y-3 my-7 flex-1">{plan.features.map(feature => <li key={feature} className="flex gap-2 items-start"><Check className="w-5 h-5 shrink-0 text-primary" />{feature}</li>)}</ul>
               <Button asChild className="w-full"><a href={`https://wa.me/447570732244?text=${encodeURIComponent("Hi Web Woven, I am interested in the " + plan.name + " website package. Could we discuss my business requirements?")}`} target="_blank" rel="noopener noreferrer"><MessageCircle className="mr-2 h-4 w-4" /> Discuss {plan.name}</a></Button>

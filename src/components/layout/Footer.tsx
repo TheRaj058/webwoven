@@ -4,12 +4,12 @@ import NewsletterSignup from "@/components/home/NewsletterSignup";
 
 const Footer = () => {
   return (
-    <footer className="bg-footer text-foreground">
+    <footer className="bg-footer text-foreground border-t border-white/10 ww-footer">
       <div className="container mx-auto px-4 py-12">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div>
             <h3 className="text-xl font-bold mb-4">Web Woven</h3>
-            <p className="text-muted">
+            <p className="text-[#b5b5b5]">
               Affordable web design and development for small businesses across the UK.
             </p>
           </div>
@@ -17,24 +17,24 @@ const Footer = () => {
             <h4 className="text-lg font-semibold mb-4">Quick Links</h4>
             <ul className="space-y-2">
               <li>
-                <Link to="/" className="text-muted hover:text-primary transition-colors">
+                <Link to="/" className="text-[#b5b5b5] hover:text-primary transition-colors">
                   Home
                 </Link>
               </li>
               <li>
-                <Link to="/about" className="text-muted hover:text-primary transition-colors">
+                <Link to="/about" className="text-[#b5b5b5] hover:text-primary transition-colors">
                   About
                 </Link>
               </li>
               <li>
-                <Link to="/services" className="text-muted hover:text-primary transition-colors">
+                <Link to="/services" className="text-[#b5b5b5] hover:text-primary transition-colors">
                   Services
                 </Link>
               </li>
-              <li><Link to="/business-launch" className="text-muted hover:text-primary transition-colors">Start a Business</Link></li>
-              <li><Link to="/get-a-quote" className="text-muted hover:text-primary transition-colors">Website Packages</Link></li>
+              <li><Link to="/business-launch" className="text-[#b5b5b5] hover:text-primary transition-colors">Start a Business</Link></li>
+              <li><Link to="/get-a-quote" className="text-[#b5b5b5] hover:text-primary transition-colors">Website Packages</Link></li>
               <li>
-                <Link to="/contact" className="text-muted hover:text-primary transition-colors">
+                <Link to="/contact" className="text-[#b5b5b5] hover:text-primary transition-colors">
                   Contact
                 </Link>
               </li>
@@ -44,25 +44,25 @@ const Footer = () => {
             <h4 className="text-lg font-semibold mb-4">Contact Us</h4>
             <ul className="space-y-3">
               <li className="flex items-start space-x-2">
-                <MapPin className="text-muted mt-1" size={18} />
-                <span className="text-muted">
+                <MapPin className="text-[#b5b5b5] mt-1" size={18} />
+                <span className="text-[#b5b5b5]">
                   4 Ketley Drive, Bilston, WV14 6AB
                 </span>
               </li>
               <li className="flex items-center space-x-2">
-                <Mail className="text-muted" size={18} />
+                <Mail className="text-[#b5b5b5]" size={18} />
                 <a
                   href="mailto:sharad@sharadrajaryal.com"
-                  className="text-muted hover:text-primary transition-colors"
+                  className="text-[#b5b5b5] hover:text-primary transition-colors"
                 >
                   sharad@sharadrajaryal.com
                 </a>
               </li>
               <li className="flex items-center space-x-2">
-                <MessageCircle className="text-muted" size={18} />
+                <MessageCircle className="text-[#b5b5b5]" size={18} />
                 <a
                   href="https://wa.me/447570732244?text=Hi%20Web%20Woven%2C%20I%27d%20like%20to%20discuss%20a%20website%20for%20my%20business." target="_blank" rel="noopener noreferrer"
-                  className="text-muted hover:text-primary transition-colors"
+                  className="text-[#b5b5b5] hover:text-primary transition-colors"
                 >
                   WhatsApp: 07570 732244
                 </a>
@@ -71,7 +71,7 @@ const Footer = () => {
           </div>
           <div>
             <h4 className="text-lg font-semibold mb-4">Newsletter</h4>
-            <p className="text-sm text-muted mb-4">
+            <p className="text-sm text-[#b5b5b5] mb-4">
               Subscribe to our newsletter for updates and insights
             </p>
             <NewsletterSignup />
@@ -80,7 +80,7 @@ const Footer = () => {
               <div className="flex space-x-4">
                 <a
                   href="https://www.linkedin.com/in/sharadraj-aryal-91531b167/"
-                  className="text-muted hover:text-primary transition-colors"
+                  className="text-[#b5b5b5] hover:text-primary transition-colors"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
@@ -90,7 +90,7 @@ const Footer = () => {
             </div>
           </div>
         </div>
-        <div className="mt-8 pt-8 border-t border-muted/20 text-center text-muted">
+        <div className="mt-8 pt-8 border-t border-muted/20 text-center text-[#b5b5b5]">
           <p>&copy; {new Date().getFullYear()} Web Woven. All rights reserved.</p>
           <p className="mt-2">
             Designed & Developed by{" "}

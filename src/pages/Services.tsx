@@ -1,4 +1,4 @@
-import { Check, Code, Paintbrush, Search, Globe, Rocket, LineChart, Settings2 } from "lucide-react";
+import { Check, Code, Paintbrush, Search, Globe, Rocket, LineChart } from "lucide-react";
 import {
   EnhancedCard,
   EnhancedCardContent,
@@ -80,7 +80,7 @@ const Services = () => {
   ];
 
   return (
-    <div className="min-h-screen pt-20 bg-background">
+    <div className="ww-subpage min-h-screen pt-20 bg-background">
       <SEOHead 
         title="Web Design & Development Services | Web Woven"
         description="Explore affordable website design, e-commerce, SEO and bespoke web development in Bilston, Wolverhampton and across the UK. View our website packages."
@@ -108,41 +108,7 @@ const Services = () => {
           }
         }}
       />
-      {/* Hero Section */}
-      <section className="py-20 relative overflow-hidden">
-        <div className="absolute inset-0">
-          <div className="absolute inset-0 bg-gradient-to-b from-primary/5 to-background" />
-          {/* Animated Web Dev Icons */}
-          {[...Array(6)].map((_, i) => (
-            <div
-              key={i}
-              className="absolute animate-float"
-              style={{
-                left: `${Math.random() * 100}%`,
-                top: `${Math.random() * 100}%`,
-                animationDelay: `${i * 0.5}s`,
-              }}
-            >
-              <Settings2
-                className="text-primary/20 animate-particle-glow"
-                size={24 + Math.random() * 24}
-                style={{ animationDelay: `${i * 0.3}s` }}
-              />
-            </div>
-          ))}
-        </div>
-        <div className="container mx-auto px-4 relative">
-          <div className="max-w-3xl mx-auto text-center">
-            <h1 className="text-4xl font-bold text-[#B3FFF0] mb-6 animate-fade-down shadow-glow">
-              Our Services
-            </h1>
-            <p className="text-xl text-white/90 animate-fade-up">
-              Practical digital solutions for small businesses, from a first website to a bespoke online platform.
-            </p>
-          </div>
-        </div>
-      </section>
-
+      <section className="ww-page-hero"><div className="ww-wrap"><span className="ww-tag">OUR SERVICES</span><h1>Built around<br/><em>your business.</em></h1><p>Practical digital solutions for small businesses, from a first website to a bespoke online platform.</p></div></section>
       {/* Services Grid */}
       <section className="py-20">
         <div className="container mx-auto px-4">
@@ -150,25 +116,25 @@ const Services = () => {
             {services.map((service, index) => (
               <EnhancedCard
                 key={index}
-                className="group hover:translate-y-[-4px] transition-all duration-300 bg-[#00E5C3] backdrop-blur-sm"
+                className="group hover:translate-y-[-4px] transition-all duration-300 bg-card backdrop-blur-sm"
               >
                 <EnhancedCardHeader>
                   <div className="flex items-center space-x-3 mb-4">
-                    <service.icon className="w-8 h-8 text-background animate-float" />
-                    <EnhancedCardTitle className="text-background shadow-glow">
+                    <service.icon className="w-8 h-8 text-foreground " />
+                    <EnhancedCardTitle className="text-foreground ">
                       {service.title}
                     </EnhancedCardTitle>
                   </div>
-                  <p className="text-background/90">{service.description}</p>
+                  <p className="text-[#b5b5b5]">{service.description}</p>
                 </EnhancedCardHeader>
                 <EnhancedCardContent>
                   <ul className="space-y-3">
                     {service.features.map((feature, featureIndex) => (
                       <li
                         key={featureIndex}
-                        className="flex items-center text-background/90 group-hover:translate-x-1 transition-transform duration-300"
+                        className="flex items-center text-[#b5b5b5]  transition-transform duration-300"
                       >
-                        <Check className="text-background mr-2 flex-shrink-0" size={20} />
+                        <Check className="text-foreground mr-2 flex-shrink-0" size={20} />
                         {feature}
                       </li>
                     ))}
@@ -184,7 +150,7 @@ const Services = () => {
       <section className="py-20 bg-card relative overflow-hidden">
         <div className="absolute inset-0 bg-dot-pattern opacity-10" />
         <div className="container mx-auto px-4 text-center relative">
-          <h2 className="text-3xl font-bold mb-6 text-[#B3FFF0] shadow-glow">
+          <h2 className="text-3xl font-bold mb-6 text-primary ">
             Ready to Get Started?
           </h2>
           <p className="text-xl mb-8 text-white/90">

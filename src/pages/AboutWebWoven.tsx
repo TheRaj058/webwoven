@@ -1,11 +1,11 @@
 import SEOHead from "@/components/seo/SEOHead";
 const AboutWebWoven = () => {
   return (
-    <div className="min-h-screen pt-20 bg-background">
+    <div className="ww-subpage min-h-screen pt-20 bg-background">
       <SEOHead title="Our Approach to Affordable Web Design | Web Woven" description="Discover how Web Woven makes professional websites accessible through clear pricing, responsive design and direct collaboration with small businesses." canonical="https://webwoven.co.uk/about-web-woven" />
       <div className="container mx-auto px-4 py-16">
         <div className="max-w-4xl mx-auto text-center">
-          <h1 className="text-4xl font-bold mb-8 text-[#B3FFF0] animate-fade-down">About Web Woven</h1>
+          <h1 className="text-4xl font-bold mb-8 text-primary ">About Web Woven</h1>
           
           <div className="space-y-8 text-foreground/90">
             <p>
@@ -17,7 +17,7 @@ const AboutWebWoven = () => {
             </p>
 
             <section className="py-8">
-              <h2 className="text-2xl font-bold mb-6 text-[#B3FFF0]">Why Your Business Needs a Website</h2>
+              <h2 className="text-2xl font-bold mb-6 text-primary">Why Your Business Needs a Website</h2>
               <p className="mb-6">
                 In today's digital-first world, having a website is no longer optional—it's essential. A well-designed website acts as a 24/7 storefront, giving your business an online presence that can attract and engage customers around the clock. Here's how a professional website can transform your business:
               </p>
@@ -30,7 +30,7 @@ const AboutWebWoven = () => {
             </section>
 
             <section className="py-8">
-              <h2 className="text-2xl font-bold mb-6 text-[#B3FFF0]">What We Offer</h2>
+              <h2 className="text-2xl font-bold mb-6 text-primary">What We Offer</h2>
               <p className="mb-6">
                 At Web Woven, we specialize in creating websites that are tailored to your unique business needs. Whether you need a simple informational site or a more complex e-commerce platform, we've got you covered. Our services include:
               </p>
@@ -44,7 +44,7 @@ const AboutWebWoven = () => {
             </section>
 
             <section className="py-8">
-              <h2 className="text-2xl font-bold mb-6 text-[#B3FFF0]">Why Choose Web Woven?</h2>
+              <h2 className="text-2xl font-bold mb-6 text-primary">Why Choose Web Woven?</h2>
               <p>
                 Our approach is simple: we combine affordability with quality. We know that a professionally built website can be a game-changer for your business, so we've structured our pricing to make it accessible without compromising on excellence. When you work with us, you're not just getting a website—you're getting a partner dedicated to your success.
               </p>
@@ -53,7 +53,7 @@ const AboutWebWoven = () => {
               </p>
             </section>
 
-            <p className="text-xl font-semibold text-[#B3FFF0]">
+            <p className="text-xl font-semibold text-primary">
               Ready to build your website? Get in touch for a free consultation.
             </p>
           </div>
