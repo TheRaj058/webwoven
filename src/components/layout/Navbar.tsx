@@ -1,11 +1,13 @@
 import { useState, useEffect } from "react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 import { EnhancedButton } from "@/components/ui/enhanced-button";
 import AnimatedLogo from "./AnimatedLogo";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
+  const { pathname } = useLocation();
+  useEffect(() => setIsOpen(false), [pathname]);
   const [isScrolled, setIsScrolled] = useState(false);
 
   useEffect(() => {
@@ -21,6 +23,7 @@ const Navbar = () => {
     { name: "Home", path: "/" },
     { name: "About", path: "/about" },
     { name: "Services", path: "/services" },
+    { name: "Start a Business", path: "/business-launch" },
     { name: "Contact", path: "/contact" },
   ];
 
@@ -39,11 +42,11 @@ const Navbar = () => {
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center space-x-8">
+          <div className="hidden lg:flex items-center space-x-6">
             {navItems.map((item) => (
               <Link
                 key={item.name}
-                to={item.path}
+                to={item.path} aria-current={pathname === item.path ? "page" : undefined}
                 className="text-foreground/80 hover:text-primary transition-colors"
               >
                 {item.name}
@@ -57,9 +60,9 @@ const Navbar = () => {
           </div>
 
           {/* Mobile Navigation Toggle */}
-          <div className="md:hidden">
+          <div className="lg:hidden">
             <button
-              onClick={() => setIsOpen(!isOpen)}
+              aria-label="Toggle navigation" aria-expanded={isOpen} onClick={() => setIsOpen(!isOpen)}
               className="text-foreground hover:text-primary transition-colors"
             >
               {isOpen ? <X size={24} /> : <Menu size={24} />}
@@ -69,12 +72,12 @@ const Navbar = () => {
 
         {/* Mobile Navigation Menu */}
         {isOpen && (
-          <div className="md:hidden">
+          <div className="lg:hidden">
             <div className="px-2 pt-2 pb-3 space-y-1 bg-card rounded-lg mt-2">
               {navItems.map((item) => (
                 <Link
                   key={item.name}
-                  to={item.path}
+                  to={item.path} aria-current={pathname === item.path ? "page" : undefined}
                   className="block px-3 py-2 text-foreground/80 hover:text-primary transition-colors"
                   onClick={() => setIsOpen(false)}
                 >

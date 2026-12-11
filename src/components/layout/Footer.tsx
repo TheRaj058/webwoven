@@ -31,6 +31,7 @@ const Footer = () => {
                   Services
                 </Link>
               </li>
+              <li><Link to="/business-launch" className="text-muted hover:text-primary transition-colors">Start a Business</Link></li>
               <li><Link to="/get-a-quote" className="text-muted hover:text-primary transition-colors">Website Packages</Link></li>
               <li>
                 <Link to="/contact" className="text-muted hover:text-primary transition-colors">

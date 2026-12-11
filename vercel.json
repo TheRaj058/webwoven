@@ -23,6 +23,10 @@
     {
       "source": "/refer-and-earn",
       "destination": "/index.html"
+    },
+    {
+      "source": "/business-launch",
+      "destination": "/index.html"
     }
   ]
 }
